@@ -767,8 +767,8 @@
    "id": "penetapan-ump-2027"
   },
   {
-   "judul": "Batas penetapan UMSK 2027",
-   "keterangan": "UMSK (upah minimum sektoral) 2027 ditetapkan terpisah dari UMK, batas paling lambat 30 November 2026 (tinggal besok/H-1). Per 29 November, UMSK Jatim 2027 belum diumumkan. Serikat (KSPI Jatim) menuntut UMSK minimal 5% di atas UMK 2027 dan UMSP ditetapkan berdasarkan Pasal 137 ayat (2) UU 27/2026. Sebagai acuan, UMSK 2026 mencakup 11 daerah termasuk Tuban (sektor semen, pembangkit listrik, pengilangan BBM) dan Gresik. Pantau Kepgub UMSK 2027 untuk memastikan apakah sektor pabrik di Tuban/Gresik ikut, agar upah sektor itu tidak di bawah ketentuan.",
+   "judul": "Batas penetapan UMSK/UMSP 2027",
+   "keterangan": "UMSK dan UMSP (upah minimum sektoral) 2027 ditetapkan terpisah dari UMK, dengan batas paling lambat hari ini, 30 November 2026. Per pagi 30 November, Kepgub UMSK/UMSP Jatim 2027 belum diumumkan resmi. Dewan Pengupahan Jatim disebut membahas UMSP untuk beberapa sektor (antara lain industri semen), tetapi angka dan daftar sektornya belum terkonfirmasi. Serikat (KSPI Jatim) menuntut UMSK minimal 5% di atas UMK 2027 dan UMSP berdasarkan Pasal 137 ayat (2) UU 27/2026. Sebagai acuan, UMSK 2026 mencakup 11 daerah termasuk Tuban (sektor semen, pembangkit listrik, pengilangan BBM) dan Gresik. Pantau Kepgub UMSK/UMSP 2027 untuk memastikan apakah sektor pabrik di Tuban/Gresik ikut, agar upah sektor itu tidak di bawah ketentuan.",
    "tanggal": "2026-11-30",
    "id": "penetapan-umsk-2027"
   },
@@ -803,12 +803,12 @@
    {
     "level": "tinggi",
     "ref": "regulasi:kepgub-jatim-umk-2027",
-    "teks": "UMK Tuban 2027 final Rp3.413.111 (naik ~5%); kunci angka ini di payroll Januari dan hitung ulang lembur, BPJS, serta THR."
+    "teks": "UMK Tuban 2027 final Rp3.413.111 (naik ~5,7%); kunci angka ini di payroll Januari dan hitung ulang lembur, BPJS, serta THR."
    },
    {
     "level": "sedang",
     "ref": "agenda:penetapan-umsk-2027",
-    "teks": "Batas UMSK sektoral Jatim 2027 besok (30 November) dan belum diumumkan; pantau apakah sektor pabrik Tuban/Gresik kena agar upah sektor tidak di bawah ketentuan."
+    "teks": "Batas UMSK/UMSP sektoral Jatim 2027 jatuh hari ini (30 November) dan belum diumumkan; pantau apakah sektor pabrik Tuban/Gresik kena agar upah sektor tak di bawah ketentuan."
    },
    {
     "level": "sedang",
@@ -823,7 +823,7 @@
    {
     "level": "info",
     "ref": "trending:tolak-ump-jatim-2027",
-    "teks": "Serikat tolak UMP Rp2,73 juta dan UMK 2027 (30 daerah dinilai di bawah KHL); berpeluang menuntut revisi/gugatan, pantau serikat internal."
+    "teks": "Serikat tolak UMP Rp2,73 juta dan UMK 2027; berpeluang menuntut revisi atau menempuh jalur hukum (PTUN), pantau sikap serikat internal."
    },
    {
     "level": "info",
@@ -831,7 +831,7 @@
     "teks": "BSU Rp900 ribu belum cair dan jadwalnya belum pasti; rapikan data upah BPJS dan ingatkan karyawan waspadai tautan palsu."
    }
   ],
-  "ringkasan": "Tidak ada regulasi baru sejak penetapan UMK 2027 (25 November). Batas penetapan UMSK sektoral Jatim 2027 tinggal besok (30 November) dan sampai pagi ini belum diumumkan; serikat menuntut UMSK minimal 5% di atas UMK. PP turunan UU 27/2026 (dana cadangan pesangon, pengupahan) juga belum terbit. UMK Tuban 2027 Rp3.413.111 tetap final untuk payroll Januari.",
-  "terakhirUpdate": "2026-11-29T09:00:00+07:00"
+  "ringkasan": "Batas penetapan UMSK dan UMSP (upah sektoral) Jatim 2027 jatuh hari ini, 30 November, dan sampai pagi ini belum ada pengumuman resmi; Dewan Pengupahan Jatim disebut membahas UMSP beberapa sektor termasuk industri semen (belum terkonfirmasi). Tidak ada regulasi baru sejak penetapan UMK 2027. PP turunan UU 27/2026 (dana cadangan pesangon, pengupahan) juga belum terbit. UMK Tuban 2027 Rp3.413.111 tetap final untuk payroll Januari.",
+  "terakhirUpdate": "2026-11-30T09:00:00+07:00"
  }
 }
