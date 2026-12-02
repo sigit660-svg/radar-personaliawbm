@@ -861,22 +861,22 @@
    {
     "level": "sedang",
     "ref": "regulasi:kepgub-jatim-umsk-2027",
-    "teks": "UMSK Jatim 2027 ditetapkan (Tuban ~Rp3,58 juta untuk sektor semen/listrik/migas); cek apakah KBLI pabrik masuk daftar sektor, kalau tidak tetap pakai UMK."
+    "teks": "UMSK Jatim 2027 sudah ditetapkan; cek apakah KBLI pabrik masuk daftar sektor Tuban (semen/listrik/migas), kalau tidak tetap pakai UMK Rp3.413.111."
    },
    {
     "level": "sedang",
     "ref": "regulasi:uu-pelindungan-ketenagakerjaan-2026",
-    "teks": "UU 27/2026 berlaku dengan transisi 1 tahun; cocokkan pasal PKWT, pesangon, dan PHK. PP turunan belum terbit, pantau JDIH Kemnaker."
+    "teks": "UU 27/2026 berlaku dengan masa transisi 1 tahun; cocokkan pasal PKWT, pesangon, dan PHK. PP turunan belum terbit, pantau JDIH Kemnaker."
    },
    {
     "level": "sedang",
     "ref": "trending:pesangon-uu-baru",
-    "teks": "Dana cadangan pesangon (Pasal 253) wajib, mulai dialihkan paling lambat Oktober 2027; anggarkan walau PP, besaran iuran, dan pengelola belum ditetapkan."
+    "teks": "Dana cadangan pesangon (Pasal 253) wajib, mulai dialihkan paling lambat Oktober 2027; anggarkan walau besaran, iuran, dan pengelola belum ditetapkan."
    },
    {
     "level": "info",
     "ref": "trending:umsk-jatim-2027-ditetapkan",
-    "teks": "FSPMI dan serikat menolak UMK/UMSK 2027 dan siapkan gugatan PTUN; pantau karena putusan bisa mengubah nilai/daftar sektor di tengah tahun."
+    "teks": "FSPMI/KSPI Jatim masih menyiapkan gugatan PTUN atas UMP/UMK/UMSK (belum terdaftar); pantau karena putusan bisa mengubah nilai/daftar sektor."
    },
    {
     "level": "info",
@@ -884,7 +884,7 @@
     "teks": "BSU Rp900 ribu belum cair dan jadwalnya belum pasti; rapikan data upah BPJS dan ingatkan karyawan waspadai tautan palsu."
    }
   ],
-  "ringkasan": "Yang baru: UMSK (upah sektoral) Jatim 2027 ditetapkan Gubernur Khofifah 30 November lewat Kepgub No. 100.3.3.1/781/013/2026, berlaku 1 Januari 2027, mencakup 11 daerah termasuk Tuban (~Rp3.583.767) dan Gresik (Rp5.837.033). UMSK hanya mengikat perusahaan yang KBLI-nya masuk daftar sektor (Tuban antara lain semen, listrik, pengilangan minyak), jadi perlu dicek apakah pabrik termasuk. Serikat (FSPMI) menyiapkan gugatan PTUN. Belum ada PP turunan UU 27/2026 yang terbit.",
-  "terakhirUpdate": "2026-12-01T09:00:00+07:00"
+  "ringkasan": "Tidak ada regulasi baru hari ini. Perkembangan terbaru tetap UMSK Jatim 2027 (Kepgub 100.3.3.1/781/013/2026, berlaku 1 Januari 2027): serikat (FSPMI/KSPI Jatim) masih menyiapkan gugatan PTUN atas UMP/UMK/UMSK dan belum terdaftar, sementara PP turunan UU 27/2026 (termasuk dana cadangan pesangon) masih disusun dan BSU Rp900 ribu belum cair.",
+  "terakhirUpdate": "2026-12-02T09:00:00+07:00"
  }
 }
