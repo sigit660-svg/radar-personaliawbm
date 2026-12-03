@@ -370,24 +370,24 @@
     "Ingatkan karyawan agar rekening bank tetap aktif supaya dana bisa masuk saat cair.",
     "Arahkan pengecekan hanya ke bsu.kemnaker.go.id, bukan tautan dari pesan berantai."
    ],
-   "diperbarui": "2026-11-24",
+   "diperbarui": "2026-12-03",
    "judul": "BSU 2026 Rp900 ribu kembali cair untuk pekerja bergaji ≤ Rp3,5 juta",
    "kategori": "Upah",
    "lingkup": "Nasional",
    "panas": 2,
-   "ringkasan": "Kemnaker menerbitkan Permenaker 16/2026 (28 Oktober) sebagai dasar BSU 2026 Rp900 ribu (Rp300 ribu × 3 bulan, Oktober–Desember) yang dibayar sekaligus untuk peserta aktif BPJS Ketenagakerjaan dengan upah maksimal Rp3,5 juta. Namun per 14 November Menaker Yassierli menyatakan dana belum cair dan belum bisa memastikan jadwal karena anggaran masih diajukan ke Kementerian Keuangan. Rencana penyaluran tetap November–Desember 2026 (belum tanggal pasti); pencairan lewat bank Himbara/PT Pos, pengecekan di bsu.kemnaker.go.id.",
+   "ringkasan": "Dasar BSU 2026 adalah Permenaker 16/2026: Rp300 ribu per bulan untuk Oktober–Desember, dibayar sekaligus Rp900 ribu bagi peserta aktif BPJS Ketenagakerjaan dengan upah maksimal Rp3,5 juta. Per akhir November 2026 dana belum cair dan jadwal resmi belum ditetapkan. Menteri Keuangan Suahasil Nazara (27 November) menyebut BSU akan segera cair, namun verifikasi data calon penerima masih berjalan di Kemenkeu sehingga tanggal pasti belum ada. Pengecekan hanya lewat bsu.kemnaker.go.id.",
    "sumber": [
     {
-     "judul": "journalarta – BSU 2026 belum cair, Menaker belum bisa pastikan jadwal (15 Nov)",
-     "url": "https://journalarta.com/news/2026/11/15/bsu-2026-belum-cair-menaker-belum-bisa-pastikan-jadwal/"
+     "judul": "Okezone – Cek rekening, BSU Rp900.000 siap cair di Desember 2026 (1 Des)",
+     "url": "https://economy.okezone.com/read/2026/12/01/320/3257339/cek-rekening-bsu-rp900-000-siap-cair-di-desember-2026"
+    },
+    {
+     "judul": "Journalarta – Jadwal pencairan BSU 2026 Rp900.000 belum cair, ini faktanya (1 Des)",
+     "url": "https://journalarta.com/news/2026/12/01/jadwal-pencairan-bsu-2026-rp-900-000-belum-cair-ini-faktanya/"
     },
     {
      "judul": "Katadata – Kapan BSU 2026 cair? Jadwal penyaluran dan cara cek",
      "url": "https://katadata.co.id/lifestyle/varia/6af6cf706b30f/kapan-bsu-2026-cair-ini-jadwal-penyaluran-dan-cara-cek-penerimanya"
-    },
-    {
-     "judul": "RCTI+/Okezone – Syarat lengkap BSU 2026",
-     "url": "https://www.rctiplus.com/news/detail/ekonomi/5505627/aturan-terbaru-dan-syarat-lengkap-penerima-bsu-2026-rp900-000"
     }
    ],
    "tag": [
@@ -395,7 +395,7 @@
     "subsidi upah",
     "BPJS Ketenagakerjaan"
    ],
-   "tanggal": "2026-11-14",
+   "tanggal": "2026-12-01",
    "id": "bsu-2026-rp900-ribu"
   },
   {
@@ -861,7 +861,7 @@
    {
     "level": "sedang",
     "ref": "regulasi:kepgub-jatim-umsk-2027",
-    "teks": "UMSK Jatim 2027 sudah ditetapkan; cek apakah KBLI pabrik masuk daftar sektor Tuban (semen/listrik/migas), kalau tidak tetap pakai UMK Rp3.413.111."
+    "teks": "UMSK Jatim 2027 sudah ditetapkan; cek apakah KBLI pabrik masuk sektor Tuban (semen/listrik/migas) — kalau tidak, dasar upah tetap UMK Rp3.413.111."
    },
    {
     "level": "sedang",
@@ -876,15 +876,15 @@
    {
     "level": "info",
     "ref": "trending:umsk-jatim-2027-ditetapkan",
-    "teks": "FSPMI/KSPI Jatim masih menyiapkan gugatan PTUN atas UMP/UMK/UMSK (belum terdaftar); pantau karena putusan bisa mengubah nilai/daftar sektor."
+    "teks": "Serikat (FSPMI/KSPI) menyiapkan gugatan PTUN atas UMP/UMK/UMSK 2027 (belum terdaftar); pantau karena putusan bisa mengubah nilai atau daftar sektor."
    },
    {
     "level": "info",
-    "ref": "regulasi:permenaker-16-2026",
-    "teks": "BSU Rp900 ribu belum cair dan jadwalnya belum pasti; rapikan data upah BPJS dan ingatkan karyawan waspadai tautan palsu."
+    "ref": "trending:bsu-2026-rp900-ribu",
+    "teks": "BSU Rp900 ribu belum cair; Menkeu sebut segera tapi tanggal belum pasti. Rapikan data upah BPJS dan ingatkan karyawan waspadai tautan palsu."
    }
   ],
-  "ringkasan": "Tidak ada regulasi baru hari ini. Perkembangan terbaru tetap UMSK Jatim 2027 (Kepgub 100.3.3.1/781/013/2026, berlaku 1 Januari 2027): serikat (FSPMI/KSPI Jatim) masih menyiapkan gugatan PTUN atas UMP/UMK/UMSK dan belum terdaftar, sementara PP turunan UU 27/2026 (termasuk dana cadangan pesangon) masih disusun dan BSU Rp900 ribu belum cair.",
-  "terakhirUpdate": "2026-12-02T09:00:00+07:00"
+  "ringkasan": "Tidak ada regulasi baru hari ini. Perkembangan terbaru: Menteri Keuangan (27 November) menyebut BSU 2026 Rp900 ribu akan segera cair, tetapi per akhir November dana belum cair dan jadwal resmi belum ada karena verifikasi data penerima masih berjalan. UMK dan UMSK Jatim 2027 sudah final, dan serikat (FSPMI/KSPI) masih menyiapkan gugatan PTUN (belum terdaftar). PP turunan UU 27/2026, termasuk dana cadangan pesangon, masih disusun.",
+  "terakhirUpdate": "2026-12-03T09:00:00+07:00"
  }
 }
