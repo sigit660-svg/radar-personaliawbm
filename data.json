@@ -370,28 +370,28 @@
     "Ingatkan karyawan agar rekening bank tetap aktif supaya dana bisa masuk saat cair.",
     "Arahkan pengecekan hanya ke bsu.kemnaker.go.id, bukan tautan dari pesan berantai."
    ],
-   "diperbarui": "2026-12-04",
+   "diperbarui": "2026-12-05",
    "judul": "BSU 2026 Rp900 ribu kembali cair untuk pekerja bergaji ≤ Rp3,5 juta",
    "kategori": "Upah",
    "lingkup": "Nasional",
    "panas": 2,
-   "ringkasan": "Dasar BSU 2026 adalah Permenaker 16/2026: Rp300 ribu per bulan untuk Oktober–Desember, dibayar sekaligus Rp900 ribu bagi peserta aktif BPJS Ketenagakerjaan dengan upah maksimal Rp3,5 juta. Perkembangan awal Desember: pemerintah menegaskan pencairan dilakukan bertahap dan sebagian penerima baru akan menerima pada 2027, bukan serentak. Menko Perekonomian Airlangga menyebut jadwal November–Desember lewat bank Himbara dan Pos Indonesia, dan pekerja tidak perlu mendaftar. Menaker menyatakan data masih dalam proses verifikasi administrasi di Kemenkeu, lalu divalidasi Kemnaker; tanggal pasti tahap pertama belum diumumkan. Pengecekan hanya lewat bsu.kemnaker.go.id, waspadai tautan palsu.",
+   "ringkasan": "Dasar BSU 2026 adalah Permenaker 16/2026: Rp300 ribu per bulan untuk Oktober–Desember, dibayar sekaligus Rp900 ribu bagi peserta aktif BPJS Ketenagakerjaan dengan upah maksimal Rp3,5 juta. Perkembangan awal Desember: Sekjen Kemnaker Cris Kuntadi menegaskan BSU masih dalam tahap pemrosesan dan belum masuk tahap penyaluran — penyelesaian anggaran dengan Kemenkeu masih berjalan, lalu verifikasi dan validasi data penerima, sehingga penetapan penerima belum dilakukan. Menko Airlangga menyebut penyaluran bertahap lewat bank Himbara dan Pos Indonesia tanpa perlu mendaftar, dan pemerintah memastikan sebagian penerima baru akan menerima pada 2027. Tanggal pasti tahap pertama belum diumumkan, jadi kabar 'cair Desember' belum tentu benar. Pengecekan hanya lewat bsu.kemnaker.go.id, waspadai tautan palsu.",
    "sumber": [
+    {
+     "judul": "Katadata – Airlangga: BSU cair bertahap, pekerja dapat Rp900 ribu",
+     "url": "https://katadata.co.id/finansial/keuangan/6b0ed393ea703/airlangga-sebut-bantuan-subsidi-upah-cair-bertahap-pekerja-dapat-rp-900-ribu"
+    },
+    {
+     "judul": "Bisnis – Sebagian BSU Rp900.000 baru cair 2027 (3 Des)",
+     "url": "https://kabar24.bisnis.com/read/20261203/243/2026535/bsu.kemnaker.go.id"
+    },
+    {
+     "judul": "Okezone – BSU Rp900.000 cair hingga 2027, ini penerimanya (3 Des)",
+     "url": "https://economy.okezone.com/read/2026/12/03/320/3257504/bsu-rp900-000-cair-hingga-2027-ini-penerimanya?page=all"
+    },
     {
      "judul": "Detik Finance – Sebagian BSU cair tahun depan (2027)",
      "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8778773/sebagian-bsu-cair-tahun-depan"
-    },
-    {
-     "judul": "Pojok Satu – BSU 2026 tak cair serentak, penyaluran disiapkan hingga 2027",
-     "url": "https://pojoksatu.id/edugov/bsu-2026-tak-cair-serentak-pemerintah-siapkan-penyaluran-hingga-2027"
-    },
-    {
-     "judul": "Okezone – Cek rekening, BSU Rp900.000 siap cair di Desember 2026",
-     "url": "https://economy.okezone.com/read/2026/12/01/320/3257339/cek-rekening-bsu-rp900-000-siap-cair-di-desember-2026"
-    },
-    {
-     "judul": "RCTI+ – BSU Rp900.000 dicairkan hingga 2027",
-     "url": "https://www.rctiplus.com/news/detail/okezone/5529209/bsu-rp900-000-dicairkan-hingga-2027"
     }
    ],
    "tag": [
@@ -722,26 +722,31 @@
    "dampakHR": [
     "Pastikan dulu apakah usaha perusahaan (MPS sigaret) masuk salah satu sektor KBLI UMSK Tuban; kalau tidak, dasar upah tetap UMK Tuban Rp3.413.111.",
     "Simpan Kepgub UMSK dan lampirannya sebagai rujukan bila ada pertanyaan dari karyawan atau pemeriksaan Disnaker.",
+    "Antisipasi pengawasan Disnaker lebih ketat: FSPMI Tuban menyoroti ada perusahaan yang tahun lalu tidak menerapkan UMSK, jadi siapkan bukti dasar upah yang dipakai.",
     "Pantau gugatan PTUN FSPMI karena putusannya bisa mengubah daftar sektor/nilai UMSK di tengah tahun."
    ],
-   "diperbarui": "2026-12-01",
+   "diperbarui": "2026-12-05",
    "judul": "UMSK Jatim 2027 ditetapkan: Tuban ~Rp3,58 juta, Gresik Rp5,84 juta; FSPMI siap gugat PTUN",
    "kategori": "Upah",
    "lingkup": "Jawa Timur",
    "panas": 3,
-   "ringkasan": "Setelah UMK 2027 ditetapkan 25 November, Gubernur Khofifah menetapkan UMSK (upah sektoral) 2027 pada 30 November lewat Kepgub No. 100.3.3.1/781/013/2026, berlaku 1 Januari 2027, mencakup 11 kabupaten/kota. Tertinggi Surabaya Rp5.941.962, lalu Gresik Rp5.837.033 dan Sidoarjo Rp5.832.696; terendah Madiun Rp2.877.323. UMSK Tuban sekitar Rp3.583.767 untuk 5 sektor, antara lain industri semen, pembangkitan listrik, dan pengilangan minyak bumi. FSPMI menilai rekomendasi daerah tidak diakomodasi penuh (di Surabaya 58 sektor usulan menjadi 52 sektor) dan menyiapkan gugatan ke PTUN. UMSK hanya mengikat perusahaan yang kode KBLI-nya masuk daftar sektor.",
+   "ringkasan": "Setelah UMK 2027 ditetapkan 25 November, Gubernur Khofifah menetapkan UMSK (upah sektoral) 2027 pada 30 November lewat Kepgub No. 100.3.3.1/781/013/2026, berlaku 1 Januari 2027, mencakup 11 kabupaten/kota. Tertinggi Surabaya Rp5.941.962, lalu Gresik Rp5.837.033 dan Sidoarjo Rp5.832.696; terendah Madiun Rp2.877.323. UMSK Tuban sekitar Rp3.583.767 untuk 5 sektor, antara lain industri semen, pembangkitan listrik, dan pengilangan minyak bumi. Ketua KC FSPMI Tuban Duraji meminta pengawasan diperketat karena pada 2026 ada perusahaan sektor migas yang tidak menerapkan UMSK. FSPMI juga menilai rekomendasi daerah tidak diakomodasi penuh (di Surabaya 58 sektor usulan menjadi 52) dan menyiapkan gugatan ke PTUN. UMSK hanya mengikat perusahaan yang kode KBLI-nya masuk daftar sektor.",
    "sumber": [
     {
      "judul": "Detik Jatim - Khofifah umumkan UMSK 2027 di 11 daerah Jatim, tertinggi Surabaya",
      "url": "https://www.detik.com/jatim/bisnis/d-8777478/khofifah-umumkan-umsk-2027-di-11-daerah-jatim-tertinggi-surabaya"
     },
     {
-     "judul": "Bisnis Surabaya - Gubernur Khofifah resmi tetapkan UMSK Jatim 2027, berikut daftarnya",
-     "url": "https://surabaya.bisnis.com/read/20261201/532/2025925/gubernur-khofifah-resmi-tetapkan-umsk-jatim-2027-berikut-daftarnya"
+     "judul": "Radar Tuban - UMSK Tuban 2027 naik jadi Rp3,58 juta, serikat minta pengawasan diperketat (2 Des)",
+     "url": "https://radartuban.jawapos.com/daerah/2612020013/umsk-tuban-2027-naik-jadi-rp-358-juta-serikat-pekerja-minta-pengawasan-diperketat"
     },
     {
      "judul": "IDN Times Jatim - UMSK Jatim 2027 disahkan Khofifah, buruh siapkan gugatan ke PTUN",
      "url": "https://jatim.idntimes.com/news/jawa-timur/umsk-jatim-2027-disahkan-khofifah-buruh-siapkan-gugatan-ke-ptun-00-hc4tp-9dmkzk"
+    },
+    {
+     "judul": "Bisnis Surabaya - Gubernur Khofifah resmi tetapkan UMSK Jatim 2027, berikut daftarnya",
+     "url": "https://surabaya.bisnis.com/read/20261201/532/2025925/gubernur-khofifah-resmi-tetapkan-umsk-jatim-2027-berikut-daftarnya"
     }
    ],
    "tag": [
@@ -865,7 +870,7 @@
    {
     "level": "sedang",
     "ref": "regulasi:kepgub-jatim-umsk-2027",
-    "teks": "UMSK Jatim 2027 sudah ditetapkan; cek apakah KBLI pabrik masuk sektor Tuban (semen/listrik/migas) — kalau tidak, dasar upah tetap UMK Rp3.413.111."
+    "teks": "UMSK Tuban 2027 ~Rp3,58 juta hanya untuk 5 sektor (semen/listrik/migas); cek KBLI pabrik — kemungkinan besar dasar upah tetap UMK Rp3.413.111."
    },
    {
     "level": "sedang",
@@ -880,15 +885,15 @@
    {
     "level": "info",
     "ref": "trending:bsu-2026-rp900-ribu",
-    "teks": "BSU Rp900 ribu dipastikan cair bertahap, sebagian baru 2027; rapikan data upah BPJS dan ingatkan karyawan waspadai tautan palsu."
+    "teks": "BSU Rp900 ribu masih diproses Kemnaker, belum ada tanggal cair dan sebagian baru 2027; rapikan data upah BPJS dan ingatkan karyawan waspada hoaks."
    },
    {
     "level": "info",
     "ref": "trending:umsk-jatim-2027-ditetapkan",
-    "teks": "Serikat (FSPMI/KSPI) menyiapkan gugatan PTUN atas upah 2027; pantau karena putusan bisa mengubah nilai atau daftar sektor."
+    "teks": "FSPMI Tuban minta pengawasan UMSK diperketat dan siapkan gugatan PTUN; pantau karena putusan bisa mengubah nilai atau daftar sektor."
    }
   ],
-  "ringkasan": "Tidak ada regulasi baru hari ini. Perkembangan terbaru: pemerintah menegaskan BSU 2026 Rp900 ribu dicairkan bertahap dan sebagian penerima baru akan menerima pada 2027, karena verifikasi data calon penerima masih berjalan di Kemenkeu. UMK dan UMSK Jatim 2027 sudah final, dan serikat masih menyiapkan langkah hukum (PTUN). PP turunan UU 27/2026, termasuk dana cadangan pesangon, belum terbit.",
-  "terakhirUpdate": "2026-12-04T09:00:00+07:00"
+  "ringkasan": "Tidak ada regulasi baru hari ini. Kemnaker menegaskan BSU 2026 Rp900 ribu masih dalam tahap pemrosesan (anggaran di Kemenkeu, lalu verifikasi data) dan belum masuk tahap penyaluran, jadi belum ada tanggal pasti pencairan dan sebagian penerima baru 2027. Di Tuban, FSPMI meminta pengawasan UMSK 2027 diperketat dan menyiapkan gugatan PTUN. PP turunan UU 27/2026 (termasuk dana cadangan pesangon) belum terbit.",
+  "terakhirUpdate": "2026-12-05T09:00:00+07:00"
  }
 }
