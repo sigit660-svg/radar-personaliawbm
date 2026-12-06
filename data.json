@@ -370,12 +370,12 @@
     "Ingatkan karyawan agar rekening bank tetap aktif supaya dana bisa masuk saat cair.",
     "Arahkan pengecekan hanya ke bsu.kemnaker.go.id, bukan tautan dari pesan berantai."
    ],
-   "diperbarui": "2026-12-05",
+   "diperbarui": "2026-12-06",
    "judul": "BSU 2026 Rp900 ribu kembali cair untuk pekerja bergaji ≤ Rp3,5 juta",
    "kategori": "Upah",
    "lingkup": "Nasional",
    "panas": 2,
-   "ringkasan": "Dasar BSU 2026 adalah Permenaker 16/2026: Rp300 ribu per bulan untuk Oktober–Desember, dibayar sekaligus Rp900 ribu bagi peserta aktif BPJS Ketenagakerjaan dengan upah maksimal Rp3,5 juta. Perkembangan awal Desember: Sekjen Kemnaker Cris Kuntadi menegaskan BSU masih dalam tahap pemrosesan dan belum masuk tahap penyaluran — penyelesaian anggaran dengan Kemenkeu masih berjalan, lalu verifikasi dan validasi data penerima, sehingga penetapan penerima belum dilakukan. Menko Airlangga menyebut penyaluran bertahap lewat bank Himbara dan Pos Indonesia tanpa perlu mendaftar, dan pemerintah memastikan sebagian penerima baru akan menerima pada 2027. Tanggal pasti tahap pertama belum diumumkan, jadi kabar 'cair Desember' belum tentu benar. Pengecekan hanya lewat bsu.kemnaker.go.id, waspadai tautan palsu.",
+   "ringkasan": "Dasar BSU 2026 adalah Permenaker 16/2026: Rp300 ribu per bulan untuk Oktober–Desember, dibayar sekaligus Rp900 ribu bagi peserta aktif BPJS Ketenagakerjaan dengan upah maksimal Rp3,5 juta. Perkembangan awal Desember: Sekjen Kemnaker Cris Kuntadi menegaskan BSU masih dalam tahap pemrosesan dan belum masuk tahap penyaluran — penyelesaian anggaran dengan Kemenkeu masih berjalan, lalu verifikasi dan validasi data penerima, sehingga penetapan penerima belum dilakukan. Menko Airlangga menyebut penyaluran bertahap lewat bank Himbara dan Pos Indonesia tanpa perlu mendaftar, dan sebagian penerima baru akan menerima pada 2027. Beberapa media (RCTI+/Sindonews) menyebut 'anggaran aman, segera cair Desember', tetapi Kemnaker belum mengumumkan tanggal pasti tahap pertama, jadi kabar tanggal pencairan belum tentu benar. Pengecekan hanya lewat bsu.kemnaker.go.id, waspadai tautan palsu.",
    "sumber": [
     {
      "judul": "Katadata – Airlangga: BSU cair bertahap, pekerja dapat Rp900 ribu",
@@ -865,35 +865,35 @@
    {
     "level": "tinggi",
     "ref": "regulasi:kepgub-jatim-umk-2027",
-    "teks": "UMK Tuban 2027 final Rp3.413.111 (naik ~5%); kunci angka ini di payroll Januari dan hitung ulang lembur, BPJS, serta THR."
+    "teks": "UMK Tuban 2027 final Rp3.413.111 (naik ~5%); kunci angka ini di master payroll Januari dan hitung ulang lembur, BPJS, serta dasar THR 2027."
    },
    {
     "level": "sedang",
     "ref": "regulasi:kepgub-jatim-umsk-2027",
-    "teks": "UMSK Tuban 2027 ~Rp3,58 juta hanya untuk 5 sektor (semen/listrik/migas); cek KBLI pabrik — kemungkinan besar dasar upah tetap UMK Rp3.413.111."
+    "teks": "UMSK Tuban 2027 ~Rp3,58 juta hanya untuk 5 sektor (semen/listrik/migas); cek KBLI pabrik sigaret — kemungkinan besar dasar upah tetap UMK Rp3.413.111, bukan UMSK."
    },
    {
     "level": "sedang",
     "ref": "regulasi:uu-pelindungan-ketenagakerjaan-2026",
-    "teks": "UU 27/2026 berlaku dengan masa transisi 1 tahun; cocokkan pasal PKWT, pesangon, dan PHK. PP turunan belum terbit, pantau JDIH Kemnaker."
+    "teks": "UU 27/2026 sudah berlaku dengan masa transisi 1 tahun; cocokkan pasal PKWT, pesangon, dan PHK. PP turunan belum terbit, pantau JDIH Kemnaker."
    },
    {
     "level": "sedang",
     "ref": "trending:pesangon-uu-baru",
-    "teks": "Dana cadangan pesangon (Pasal 253) wajib, mulai dialihkan paling lambat Oktober 2027; anggarkan walau besaran dan pengelola belum ditetapkan."
+    "teks": "Dana cadangan pesangon (Pasal 253) wajib dan aturan turunannya masih disusun; anggarkan sekarang walau besaran dan pengelola belum ditetapkan, pengalihan dana mulai paling lambat Oktober 2027."
    },
    {
     "level": "info",
     "ref": "trending:bsu-2026-rp900-ribu",
-    "teks": "BSU Rp900 ribu masih diproses Kemnaker, belum ada tanggal cair dan sebagian baru 2027; rapikan data upah BPJS dan ingatkan karyawan waspada hoaks."
+    "teks": "BSU Rp900 ribu belum cair, tanggal tahap pertama belum pasti; rapikan data upah yang dilaporkan ke BPJS dan ingatkan karyawan waspada kabar/tautan palsu."
    },
    {
     "level": "info",
     "ref": "trending:umsk-jatim-2027-ditetapkan",
-    "teks": "FSPMI Tuban minta pengawasan UMSK diperketat dan siapkan gugatan PTUN; pantau karena putusan bisa mengubah nilai atau daftar sektor."
+    "teks": "Serikat Jatim menyiapkan gugatan PTUN atas UMK/UMSK 2027; pantau karena putusan bisa mengubah nilai upah di tengah tahun."
    }
   ],
-  "ringkasan": "Tidak ada regulasi baru hari ini. Kemnaker menegaskan BSU 2026 Rp900 ribu masih dalam tahap pemrosesan (anggaran di Kemenkeu, lalu verifikasi data) dan belum masuk tahap penyaluran, jadi belum ada tanggal pasti pencairan dan sebagian penerima baru 2027. Di Tuban, FSPMI meminta pengawasan UMSK 2027 diperketat dan menyiapkan gugatan PTUN. PP turunan UU 27/2026 (termasuk dana cadangan pesangon) belum terbit.",
-  "terakhirUpdate": "2026-12-05T09:00:00+07:00"
+  "ringkasan": "Tidak ada regulasi baru hari ini. BSU 2026 Rp900 ribu masih dalam tahap pemrosesan (anggaran dengan Kemenkeu disebut hampir rampung), tetapi Kemnaker belum mengumumkan tanggal pasti pencairan tahap pertama dan sebagian penerima baru 2027. Aturan turunan (PP) UU 27/2026 termasuk dana cadangan pesangon masih disusun dan belum terbit. Serikat buruh Jatim (GASPER/FSPMI) menyiapkan gugatan PTUN atas penetapan UMK/UMSK 2027, belum ada perkara yang terkonfirmasi terdaftar.",
+  "terakhirUpdate": "2026-12-06T09:00:00+07:00"
  }
 }
