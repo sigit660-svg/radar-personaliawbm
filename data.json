@@ -163,14 +163,14 @@
     "Siapkan jawaban standar untuk pertanyaan karyawan dan arahkan pengecekan ke situs resmi bsu.kemnaker.go.id, bukan tautan dari pesan berantai.",
     "Jangan memotong atau menahan BSU; dana ditransfer langsung ke rekening/kanal penerima."
    ],
-   "diperbarui": "2026-11-02",
+   "diperbarui": "2026-12-07",
    "jenis": "Permenaker",
    "judul": "Permenaker tentang Pedoman Pemberian Bantuan Subsidi Upah (BSU) 2026",
    "lingkup": "Nasional",
    "nomor": "Permenaker No. 16 Tahun 2026 (perubahan kedua atas Permenaker 10/2022)",
-   "prioritas": "sedang",
-   "ringkasan": "Pemerintah kembali menyalurkan BSU 2026 sebesar Rp300 ribu per bulan selama 3 bulan, dibayar sekaligus Rp900 ribu. Syaratnya WNI ber-NIK, peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026, dan upah paling banyak Rp3,5 juta (atau setara UMP/UMK bila UMK di atas Rp3,5 juta, dibulatkan ke atas). Acuannya upah terakhir yang dilaporkan pemberi kerja ke BPJS Ketenagakerjaan (upah pokok + tunjangan tetap). ASN, TNI, dan Polri dikecualikan. Jadwal pencairan resmi belum terkonfirmasi; informasi diarahkan ke bsu.kemnaker.go.id.",
-   "status": "Berlaku",
+   "prioritas": "rendah",
+   "ringkasan": "SUDAH DIGANTI. Permenaker 16/2026 adalah dasar BSU 2026 versi lama (Rp300 ribu per bulan selama 3 bulan, total Rp900 ribu). Pada 4 Desember 2026 aturan ini digantikan Permenaker 18/2026 yang memangkas nilai BSU menjadi Rp600 ribu dan dibayar sekaligus. Untuk ketentuan yang berlaku sekarang, lihat dokumen Permenaker 18/2026. Syarat dasar penerima tidak banyak berubah (peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026, upah maksimal Rp3,5 juta).",
+   "status": "Dicabut",
    "sumber": [
     {
      "judul": "Lintas Tungkal – Kemnaker terbitkan Permenaker BSU 2026",
@@ -189,6 +189,55 @@
    ],
    "tanggal": "2026-10-28",
    "id": "permenaker-16-2026"
+  },
+  {
+   "berlaku": "Sejak diundangkan, 4 Desember 2026",
+   "dampakHR": [
+    "Perbarui informasi ke karyawan: nilai BSU 2026 sekarang Rp600 ribu dibayar sekaligus (bukan Rp900 ribu dicicil 3 bulan); dasar hukumnya Permenaker 18/2026.",
+    "Cocokkan upah yang dilaporkan ke BPJS Ketenagakerjaan (acuan per Agustus 2026) dengan payroll agar karyawan yang berhak tidak terlewat.",
+    "Tarik daftar karyawan dengan upah <= Rp3,5 juta sebagai perkiraan calon penerima dan pastikan kepesertaan BPJS-nya aktif.",
+    "Ingatkan karyawan bahwa jadwal pencairan per bank belum pasti dan sebagian baru cair 2027; arahkan pengecekan hanya ke bsu.kemnaker.go.id dan waspadai tautan/pesan palsu.",
+    "Jangan memotong atau menahan BSU; dana ditransfer langsung ke rekening/kanal penerima."
+   ],
+   "diperbarui": "2026-12-07",
+   "jenis": "Permenaker",
+   "judul": "Permenaker tentang BSU 2026 (nilai diturunkan jadi Rp600 ribu)",
+   "lingkup": "Nasional",
+   "nomor": "Permenaker No. 18 Tahun 2026 (perubahan atas Permenaker 16/2026 tentang BSU)",
+   "prioritas": "sedang",
+   "ringkasan": "Pemerintah menerbitkan Permenaker No. 18 Tahun 2026 (ditetapkan dan diundangkan 4 Desember 2026) menggantikan Permenaker 16/2026. Aturan baru ini memangkas nilai Bantuan Subsidi Upah (BSU) 2026 dari Rp900 ribu menjadi Rp600 ribu dan dibayar sekaligus (bukan dicicil Rp300 ribu per bulan selama 3 bulan), untuk periode November-Desember 2026. Syarat penerima pada dasarnya tidak berubah: WNI ber-NIK, peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026, dan upah terakhir yang dilaporkan ke BPJS paling banyak Rp3,5 juta; ASN, TNI, dan Polri dikecualikan. Pemerintah (Wamen terkait) menyebut pemangkasan karena pertimbangan ruang anggaran. Jadwal pencairan per bank belum dipastikan, penyaluran dilakukan bertahap, dan sebagian penerima kemungkinan baru menerima pada 2027. Cek hanya lewat bsu.kemnaker.go.id.",
+   "status": "Berlaku",
+   "sumber": [
+    {
+     "judul": "Medcom - BSU Kemnaker 2026 cair Rp600 ribu, cek syarat penerima",
+     "url": "https://www.medcom.id/pendidikan/jobseeker/GNGGdqdN-aturan-baru-bsu-kemenaker-2026-cair-rp600-ribu-cek-syarat-penerimanya"
+    },
+    {
+     "judul": "Radar Kediri - Ketentuan baru BSU 2026, Kemnaker cairkan Rp600 ribu bukan Rp900 ribu",
+     "url": "https://radarkediri.jawapos.com/ekonomi/2612060005/ketentuan-baru-bsu-2026-kemnaker-cairkan-rp600-ribu-bukan-rp900-ribu"
+    },
+    {
+     "judul": "Suara - Kenapa BSU 2026 turun jadi Rp600 ribu, penjelasan Kemnaker dan jadwal pencairan",
+     "url": "https://www.suara.com/lifestyle/2026/12/06/110922/kenapa-bsu-2026-turun-jadi-rp600-ribu-ini-penjelasan-kemnaker-dan-jadwal-pencairannya"
+    },
+    {
+     "judul": "Galamedia (Pikiran Rakyat) - BSU 2026 cair Rp600 ribu sekaligus, Permenaker 18/2026",
+     "url": "https://galamedia.pikiran-rakyat.com/news/pr-3510597294/bsu-2026-resmi-cair-rp-600000-sekaligus-cek-aturan-baru-permenaker-182026-dan-3-syarat-penerimanya"
+    },
+    {
+     "judul": "Solo Balapan (Jawa Pos) - BSU dipangkas jadi Rp600 ribu, Dradjad Wibowo ungkap penyebab",
+     "url": "https://solobalapan.jawapos.com/berita-utama/2612070003/bsu-dipangkas-dari-rp900-ribu-jadi-rp600-ribu-dradjad-wibowo-ungkap-penyebabnya"
+    }
+   ],
+   "tag": [
+    "BSU",
+    "subsidi upah",
+    "BPJS Ketenagakerjaan",
+    "Rp600 ribu",
+    "data upah"
+   ],
+   "tanggal": "2026-12-04",
+   "id": "permenaker-18-2026"
   },
   {
    "berlaku": "30 April 2026. Perjanjian alih daya yang sudah ada wajib menyesuaikan paling lambat 2 tahun sejak diundangkan.",
@@ -365,33 +414,33 @@
  "tr": [
   {
    "dampakHR": [
-    "Sampaikan ke karyawan bahwa jadwal pencairan BSU belum pasti agar tidak termakan kabar/tautan hoaks.",
-    "Verifikasi data upah dan status kepesertaan BPJS Ketenagakerjaan untuk karyawan bergaji ≤ Rp3,5 juta.",
-    "Ingatkan karyawan agar rekening bank tetap aktif supaya dana bisa masuk saat cair.",
+    "Perbarui pesan ke karyawan: nilai BSU 2026 kini Rp600 ribu dibayar sekaligus (bukan Rp900 ribu); jadwal pencairan per bank belum pasti.",
+    "Verifikasi data upah dan status kepesertaan BPJS Ketenagakerjaan untuk karyawan bergaji <= Rp3,5 juta.",
+    "Ingatkan karyawan agar rekening bank tetap aktif dan sebagian BSU mungkin baru cair pada 2027.",
     "Arahkan pengecekan hanya ke bsu.kemnaker.go.id, bukan tautan dari pesan berantai."
    ],
-   "diperbarui": "2026-12-06",
-   "judul": "BSU 2026 Rp900 ribu kembali cair untuk pekerja bergaji ≤ Rp3,5 juta",
+   "diperbarui": "2026-12-07",
+   "judul": "BSU 2026 dipangkas jadi Rp600 ribu (dibayar sekaligus) lewat Permenaker 18/2026",
    "kategori": "Upah",
    "lingkup": "Nasional",
-   "panas": 2,
-   "ringkasan": "Dasar BSU 2026 adalah Permenaker 16/2026: Rp300 ribu per bulan untuk Oktober–Desember, dibayar sekaligus Rp900 ribu bagi peserta aktif BPJS Ketenagakerjaan dengan upah maksimal Rp3,5 juta. Perkembangan awal Desember: Sekjen Kemnaker Cris Kuntadi menegaskan BSU masih dalam tahap pemrosesan dan belum masuk tahap penyaluran — penyelesaian anggaran dengan Kemenkeu masih berjalan, lalu verifikasi dan validasi data penerima, sehingga penetapan penerima belum dilakukan. Menko Airlangga menyebut penyaluran bertahap lewat bank Himbara dan Pos Indonesia tanpa perlu mendaftar, dan sebagian penerima baru akan menerima pada 2027. Beberapa media (RCTI+/Sindonews) menyebut 'anggaran aman, segera cair Desember', tetapi Kemnaker belum mengumumkan tanggal pasti tahap pertama, jadi kabar tanggal pencairan belum tentu benar. Pengecekan hanya lewat bsu.kemnaker.go.id, waspadai tautan palsu.",
+   "panas": 3,
+   "ringkasan": "Pada 4 Desember 2026 pemerintah menerbitkan Permenaker 18/2026 yang mengubah skema BSU 2026: nilainya turun dari Rp900 ribu menjadi Rp600 ribu dan dibayar sekaligus (sebelumnya rencana Rp300 ribu per bulan selama 3 bulan), untuk periode November-Desember 2026. Pemerintah menyebut pemangkasan karena pertimbangan ruang anggaran. Syarat penerima pada dasarnya tetap: peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026 dan upah maksimal Rp3,5 juta; ASN, TNI, Polri dikecualikan. Jadwal pencairan per bank belum dipastikan, penyaluran bertahap lewat bank Himbara dan Pos Indonesia tanpa perlu mendaftar, dan sebagian penerima kemungkinan baru menerima pada 2027. Pengecekan hanya lewat bsu.kemnaker.go.id, waspadai tautan palsu.",
    "sumber": [
     {
-     "judul": "Katadata – Airlangga: BSU cair bertahap, pekerja dapat Rp900 ribu",
-     "url": "https://katadata.co.id/finansial/keuangan/6b0ed393ea703/airlangga-sebut-bantuan-subsidi-upah-cair-bertahap-pekerja-dapat-rp-900-ribu"
+     "judul": "Medcom - BSU Kemnaker 2026 cair Rp600 ribu, cek syarat penerima",
+     "url": "https://www.medcom.id/pendidikan/jobseeker/GNGGdqdN-aturan-baru-bsu-kemenaker-2026-cair-rp600-ribu-cek-syarat-penerimanya"
     },
     {
-     "judul": "Bisnis – Sebagian BSU Rp900.000 baru cair 2027 (3 Des)",
-     "url": "https://kabar24.bisnis.com/read/20261203/243/2026535/bsu.kemnaker.go.id"
+     "judul": "Radar Kediri - Mengapa BSU dipangkas dari Rp900 ribu jadi Rp600 ribu, penjelasan pemerintah",
+     "url": "https://radarkediri.jawapos.com/ekonomi/2612070012/mengapa-bsu-dipangkas-dari-rp900-ribu-jadi-rp600-ribu-ini-penjelasan-pemerintah"
     },
     {
-     "judul": "Okezone – BSU Rp900.000 cair hingga 2027, ini penerimanya (3 Des)",
-     "url": "https://economy.okezone.com/read/2026/12/03/320/3257504/bsu-rp900-000-cair-hingga-2027-ini-penerimanya?page=all"
+     "judul": "Suara - Kenapa BSU 2026 turun jadi Rp600 ribu, penjelasan Kemnaker dan jadwal",
+     "url": "https://www.suara.com/lifestyle/2026/12/06/110922/kenapa-bsu-2026-turun-jadi-rp600-ribu-ini-penjelasan-kemnaker-dan-jadwal-pencairannya"
     },
     {
-     "judul": "Detik Finance – Sebagian BSU cair tahun depan (2027)",
-     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8778773/sebagian-bsu-cair-tahun-depan"
+     "judul": "Galamedia (Pikiran Rakyat) - BSU 2026 cair Rp600 ribu sekaligus, Permenaker 18/2026",
+     "url": "https://galamedia.pikiran-rakyat.com/news/pr-3510597294/bsu-2026-resmi-cair-rp-600000-sekaligus-cek-aturan-baru-permenaker-182026-dan-3-syarat-penerimanya"
     }
    ],
    "tag": [
@@ -399,7 +448,7 @@
     "subsidi upah",
     "BPJS Ketenagakerjaan"
    ],
-   "tanggal": "2026-12-01",
+   "tanggal": "2026-12-04",
    "id": "bsu-2026-rp900-ribu"
   },
   {
@@ -870,30 +919,30 @@
    {
     "level": "sedang",
     "ref": "regulasi:kepgub-jatim-umsk-2027",
-    "teks": "UMSK Tuban 2027 ~Rp3,58 juta hanya untuk 5 sektor (semen/listrik/migas); cek KBLI pabrik sigaret — kemungkinan besar dasar upah tetap UMK Rp3.413.111, bukan UMSK."
+    "teks": "UMSK Tuban 2027 ~Rp3,58 juta hanya untuk 5 sektor (semen/listrik/migas); cek KBLI pabrik sigaret - kemungkinan besar dasar upah tetap UMK Rp3.413.111, bukan UMSK."
+   },
+   {
+    "level": "sedang",
+    "ref": "regulasi:permenaker-18-2026",
+    "teks": "BSU 2026 dipangkas jadi Rp600 ribu (dibayar sekaligus) lewat Permenaker 18/2026; rapikan data upah BPJS karyawan <= Rp3,5 juta dan ingatkan jadwal cair belum pasti, waspada hoaks."
    },
    {
     "level": "sedang",
     "ref": "regulasi:uu-pelindungan-ketenagakerjaan-2026",
-    "teks": "UU 27/2026 sudah berlaku dengan masa transisi 1 tahun; cocokkan pasal PKWT, pesangon, dan PHK. PP turunan belum terbit, pantau JDIH Kemnaker."
+    "teks": "UU 27/2026 berlaku dengan masa transisi 1 tahun; cocokkan pasal PKWT, pesangon, dan PHK. PP turunan belum terbit, pantau JDIH Kemnaker."
    },
    {
     "level": "sedang",
     "ref": "trending:pesangon-uu-baru",
-    "teks": "Dana cadangan pesangon (Pasal 253) wajib dan aturan turunannya masih disusun; anggarkan sekarang walau besaran dan pengelola belum ditetapkan, pengalihan dana mulai paling lambat Oktober 2027."
-   },
-   {
-    "level": "info",
-    "ref": "trending:bsu-2026-rp900-ribu",
-    "teks": "BSU Rp900 ribu belum cair, tanggal tahap pertama belum pasti; rapikan data upah yang dilaporkan ke BPJS dan ingatkan karyawan waspada kabar/tautan palsu."
+    "teks": "Dana cadangan pesangon (Pasal 253) wajib dan aturan turunannya masih disusun; anggarkan sekarang, pengalihan dana mulai paling lambat Oktober 2027."
    },
    {
     "level": "info",
     "ref": "trending:umsk-jatim-2027-ditetapkan",
-    "teks": "Serikat Jatim menyiapkan gugatan PTUN atas UMK/UMSK 2027; pantau karena putusan bisa mengubah nilai upah di tengah tahun."
+    "teks": "Serikat Jatim (FSPMI) menyiapkan gugatan PTUN atas UMK/UMSK 2027; pantau karena putusan bisa mengubah nilai upah di tengah tahun."
    }
   ],
-  "ringkasan": "Tidak ada regulasi baru hari ini. BSU 2026 Rp900 ribu masih dalam tahap pemrosesan (anggaran dengan Kemenkeu disebut hampir rampung), tetapi Kemnaker belum mengumumkan tanggal pasti pencairan tahap pertama dan sebagian penerima baru 2027. Aturan turunan (PP) UU 27/2026 termasuk dana cadangan pesangon masih disusun dan belum terbit. Serikat buruh Jatim (GASPER/FSPMI) menyiapkan gugatan PTUN atas penetapan UMK/UMSK 2027, belum ada perkara yang terkonfirmasi terdaftar.",
-  "terakhirUpdate": "2026-12-06T09:00:00+07:00"
+  "ringkasan": "Perubahan hari ini: pemerintah menerbitkan Permenaker 18/2026 (4 Desember) yang memangkas BSU 2026 dari Rp900 ribu menjadi Rp600 ribu dan dibayar sekaligus; syarat penerima pada dasarnya tetap, tetapi jadwal pencairan per bank belum dipastikan dan sebagian baru cair 2027. Aturan turunan (PP) UU 27/2026 termasuk dana cadangan pesangon masih belum terbit, dan gugatan PTUN serikat Jatim atas UMK/UMSK 2027 masih sebatas persiapan (belum terdaftar).",
+  "terakhirUpdate": "2026-12-07T09:00:00+07:00"
  }
 }
