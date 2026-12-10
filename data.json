@@ -194,18 +194,18 @@
    "berlaku": "Sejak diundangkan, 4 Desember 2026",
    "dampakHR": [
     "Perbarui informasi ke karyawan: nilai BSU 2026 sekarang Rp600 ribu dibayar sekaligus (bukan Rp900 ribu dicicil 3 bulan); dasar hukumnya Permenaker 18/2026.",
+    "Sampaikan jadwal terbaru: BSU ditargetkan cair setelah 14 Desember 2026 lewat bank Himbara (BRI/BNI/BSI/Mandiri) atau Pos Indonesia; tanggal pasti per orang bisa berbeda.",
     "Cocokkan upah yang dilaporkan ke BPJS Ketenagakerjaan (acuan per Agustus 2026) dengan payroll agar karyawan yang berhak tidak terlewat.",
     "Tarik daftar karyawan dengan upah <= Rp3,5 juta sebagai perkiraan calon penerima dan pastikan kepesertaan BPJS-nya aktif.",
-    "Ingatkan karyawan bahwa jadwal pencairan per bank belum pasti dan sebagian baru cair 2027; arahkan pengecekan hanya ke bsu.kemnaker.go.id dan waspadai tautan/pesan palsu.",
-    "Jangan memotong atau menahan BSU; dana ditransfer langsung ke rekening/kanal penerima."
+    "Arahkan pengecekan hanya ke bsu.kemnaker.go.id pakai NIK, waspadai tautan/pesan palsu, dan jangan memotong atau menahan BSU; dana ditransfer langsung ke rekening/kanal penerima."
    ],
-   "diperbarui": "2026-12-08",
+   "diperbarui": "2026-12-10",
    "jenis": "Permenaker",
    "judul": "Permenaker tentang BSU 2026 (nilai diturunkan jadi Rp600 ribu)",
    "lingkup": "Nasional",
    "nomor": "Permenaker No. 18 Tahun 2026 (perubahan ketiga atas Permenaker 10/2022; menggantikan skema BSU pada Permenaker 16/2026)",
    "prioritas": "sedang",
-   "ringkasan": "Pemerintah menerbitkan Permenaker No. 18 Tahun 2026 (ditetapkan dan diundangkan 4 Desember 2026), yang secara resmi merupakan perubahan ketiga atas Permenaker 10/2022 dan mengubah Pasal 6 soal besaran. Aturan ini memangkas nilai Bantuan Subsidi Upah (BSU) 2026 dari Rp900 ribu menjadi Rp600 ribu dan dibayar sekaligus (bukan dicicil Rp300 ribu per bulan selama 3 bulan), untuk periode November-Desember 2026. Syarat penerima pada dasarnya tidak berubah: WNI ber-NIK, peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026, dan upah terakhir yang dilaporkan ke BPJS paling banyak Rp3,5 juta; ASN, TNI, dan Polri dikecualikan. Pemerintah menyebut pemangkasan karena pertimbangan ruang anggaran dan tata kelola penyaluran. KSPI (Said Iqbal) memprotes pemangkasan dan meminta nilai tetap Rp900 ribu. Jadwal pencairan per bank belum dipastikan dan dilakukan bertahap; per 7-8 Desember laman resmi bsu.kemnaker.go.id dilaporkan belum menampilkan angka baru, jadi hasil cek bisa belum sesuai. Cek hanya lewat bsu.kemnaker.go.id.",
+   "ringkasan": "Pemerintah menerbitkan Permenaker No. 18 Tahun 2026 (ditetapkan dan diundangkan 4 Desember 2026), perubahan ketiga atas Permenaker 10/2022 yang mengubah Pasal 6 soal besaran. Aturan ini memangkas nilai Bantuan Subsidi Upah (BSU) 2026 dari Rp900 ribu menjadi Rp600 ribu dan dibayar sekaligus (bukan dicicil Rp300 ribu per bulan selama 3 bulan), untuk periode November-Desember 2026. Syarat penerima pada dasarnya tidak berubah: WNI ber-NIK, peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026, dan upah terakhir yang dilaporkan ke BPJS paling banyak Rp3,5 juta; ASN, TNI, dan Polri dikecualikan. Jadwal pencairan: pada 8-9 Desember Menko Perekonomian Airlangga menyebut BSU ditargetkan cair setelah 14 Desember 2026 dan diupayakan sebelum tutup buku APBN 2026, lewat bank Himbara dan PT Pos Indonesia; sekitar 12,27 juta pekerja disebut lolos verifikasi. Kabar sebagian/sisa Rp300 ribu lewat skema carry-over pada Januari 2027 belum terkonfirmasi. KSPI memprotes pemangkasan dan meminta nilai tetap Rp900 ribu. Cek hanya lewat bsu.kemnaker.go.id.",
    "status": "Berlaku",
    "sumber": [
     {
@@ -213,16 +213,16 @@
      "url": "https://www.detik.com/jatim/berita/d-8788191/bsu-2026-rp600-ribu-dibayar-sekaligus-simak-aturan-terbarunya"
     },
     {
-     "judul": "Radar Bojonegoro (8 Des) - BSU 2026 dipangkas jadi Rp600 ribu, cek syarat dan cara cek status",
-     "url": "https://radarbojonegoro.jawapos.com/life-style/2612080071/bsu-2026-dipangkas-jadi-rp600-ribu-cek-syarat-dan-cara-cek-statusmu"
+     "judul": "Radar Pati (9 Des) - Airlangga: BSU Rp600 ribu cair setelah 14 Desember",
+     "url": "https://radarpati.jawapos.com/ekonomi/2612090058/menko-perekonomian-airlangga-bsu-rp-600-ribu-cair-setelah-14-desember-ini-cara-cek-penerima"
+    },
+    {
+     "judul": "RMOL (9 Des) - BSU Rp600 ribu ditargetkan cair sebelum tutup buku APBN 2026",
+     "url": "https://rmol.id/read/2026/12/09/731159/bsu-rp600-ribu-ditargetkan-cair-sebelum-tutup-buku-apbn-2026"
     },
     {
      "judul": "Medcom - BSU Kemnaker 2026 cair Rp600 ribu, cek syarat penerima",
      "url": "https://www.medcom.id/pendidikan/jobseeker/GNGGdqdN-aturan-baru-bsu-kemenaker-2026-cair-rp600-ribu-cek-syarat-penerimanya"
-    },
-    {
-     "judul": "Suara - Kenapa BSU 2026 turun jadi Rp600 ribu, penjelasan Kemnaker dan jadwal pencairan",
-     "url": "https://www.suara.com/lifestyle/2026/12/06/110922/kenapa-bsu-2026-turun-jadi-rp600-ribu-ini-penjelasan-kemnaker-dan-jadwal-pencairannya"
     }
    ],
    "tag": [
@@ -410,33 +410,33 @@
  "tr": [
   {
    "dampakHR": [
-    "Perbarui pesan ke karyawan: nilai BSU 2026 kini Rp600 ribu dibayar sekaligus (bukan Rp900 ribu); jadwal pencairan per bank belum pasti.",
-    "Verifikasi data upah dan status kepesertaan BPJS Ketenagakerjaan untuk karyawan bergaji <= Rp3,5 juta.",
-    "Ingatkan karyawan agar rekening bank tetap aktif dan sebagian BSU mungkin baru cair pada 2027.",
-    "Arahkan pengecekan hanya ke bsu.kemnaker.go.id, bukan tautan dari pesan berantai."
+    "Perbarui pesan ke karyawan: BSU 2026 Rp600 ribu ditargetkan cair setelah 14 Desember 2026 lewat bank Himbara (BRI/BNI/BSI/Mandiri) atau Pos Indonesia; tanggal pasti per orang belum tentu sama.",
+    "Verifikasi data upah dan status kepesertaan BPJS Ketenagakerjaan karyawan bergaji <= Rp3,5 juta agar yang berhak tidak terlewat.",
+    "Ingatkan karyawan agar rekening bank tetap aktif; sebagian/sisa dana mungkin baru cair pada 2027 (skema carry-over, belum pasti).",
+    "Arahkan pengecekan hanya ke bsu.kemnaker.go.id pakai NIK, jangan lewat tautan dari pesan berantai, dan jangan memotong/menahan BSU karyawan."
    ],
-   "diperbarui": "2026-12-09",
+   "diperbarui": "2026-12-10",
    "judul": "BSU 2026 dipangkas jadi Rp600 ribu (dibayar sekaligus) lewat Permenaker 18/2026",
    "kategori": "Upah",
    "lingkup": "Nasional",
    "panas": 3,
-   "ringkasan": "Pada 4 Desember 2026 pemerintah menerbitkan Permenaker 18/2026 (perubahan ketiga atas Permenaker 10/2022) yang mengubah skema BSU 2026: nilainya turun dari Rp900 ribu menjadi Rp600 ribu dan dibayar sekaligus (semula rencana Rp300 ribu per bulan selama 3 bulan), untuk periode November-Desember 2026. Wakil Menko Perekonomian menjelaskan dana diberikan untuk November dan Desember masing-masing Rp300 ribu. KSPI (Said Iqbal) memprotes: pada 7 Desember ia menyatakan akan menyurati Menaker, Menko Airlangga, dan Presiden Prabowo agar nilai dikembalikan ke Rp900 ribu, karena sebelumnya Airlangga menyebut angka Rp900 ribu. Media masih simpang siur (sebagian berita awal Desember tetap menyebut Rp900 ribu). Syarat penerima tetap: peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026 dan upah maksimal Rp3,5 juta; ASN, TNI, Polri dikecualikan. Penyaluran bertahap lewat bank Himbara dan Pos Indonesia tanpa perlu mendaftar; sampai awal Desember belum ada penerima yang melaporkan dana cair dan jadwal per bank belum pasti (sebagian bisa mundur ke 2027). Pengecekan hanya lewat bsu.kemnaker.go.id, waspadai tautan palsu.",
+   "ringkasan": "BSU 2026 diatur Permenaker 18/2026 (4 Desember): nilainya turun dari Rp900 ribu menjadi Rp600 ribu dan dibayar sekaligus untuk periode November-Desember 2026 (masing-masing Rp300 ribu). Kabar terbaru soal jadwal: pada 8-9 Desember Menko Perekonomian Airlangga menyatakan BSU ditargetkan cair SETELAH 14 Desember 2026 (sekitar pekan ketiga Desember) dan diupayakan sebelum tutup buku APBN 2026; penyaluran lewat bank Himbara (BRI, BNI, BSI, Mandiri) dan PT Pos Indonesia tanpa perlu mendaftar. Pemerintah menyebut sekitar 12,27 juta pekerja lolos verifikasi. Tanggal 14 Desember bukan jaminan dana langsung masuk hari itu karena bergantung kesiapan data. Ada kabar sebagian/sisa Rp300 ribu menyusul lewat skema carry-over pada Januari 2027, tetapi sumber masih simpang siur dan belum terkonfirmasi. KSPI (Said Iqbal) sebelumnya memprotes pemangkasan dan meminta nilai dikembalikan ke Rp900 ribu. Syarat penerima tetap: peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026 dan upah maksimal Rp3,5 juta; ASN, TNI, Polri dikecualikan. Pengecekan hanya lewat bsu.kemnaker.go.id pakai NIK, waspadai tautan palsu.",
    "sumber": [
+    {
+     "judul": "Radar Pati (9 Des) - Airlangga: BSU Rp600 ribu cair setelah 14 Desember, cara cek penerima",
+     "url": "https://radarpati.jawapos.com/ekonomi/2612090058/menko-perekonomian-airlangga-bsu-rp-600-ribu-cair-setelah-14-desember-ini-cara-cek-penerima"
+    },
+    {
+     "judul": "Radar Solo (10 Des) - BSU 2026 cair mulai 14 Desember, cek rekening Himbara di bsu.kemnaker.go.id",
+     "url": "https://radarsolo.jawapos.com/nasional/2612100015/bsu-2026-cair-mulai-14-desember-cek-rekening-bri-bni-bsi-mandiri-buka-bsukemnakergoid-pakai-nik-ktp"
+    },
+    {
+     "judul": "RMOL (9 Des) - BSU Rp600 ribu ditargetkan cair sebelum tutup buku APBN 2026",
+     "url": "https://rmol.id/read/2026/12/09/731159/bsu-rp600-ribu-ditargetkan-cair-sebelum-tutup-buku-apbn-2026"
+    },
     {
      "judul": "Detik Jatim - BSU 2026 Rp600 ribu dibayar sekaligus, simak aturan terbarunya",
      "url": "https://www.detik.com/jatim/berita/d-8788191/bsu-2026-rp600-ribu-dibayar-sekaligus-simak-aturan-terbarunya"
-    },
-    {
-     "judul": "Radar Bojonegoro (8 Des) - BSU 2026 dipangkas jadi Rp600 ribu, cek syarat dan cara cek status",
-     "url": "https://radarbojonegoro.jawapos.com/life-style/2612080071/bsu-2026-dipangkas-jadi-rp600-ribu-cek-syarat-dan-cara-cek-statusmu"
-    },
-    {
-     "judul": "Radar Jember (7 Des) - BSU 2026 berubah jadi Rp600 ribu, aturan terbaru dan syarat penerima",
-     "url": "https://radarjember.jawapos.com/nasional/2612070017/bsu-2026-berubah-jadi-rp600-ribu-ini-aturan-terbaru-dan-syarat-penerimanya"
-    },
-    {
-     "judul": "Medcom - BSU Kemnaker 2026 cair Rp600 ribu, cek syarat penerima",
-     "url": "https://www.medcom.id/pendidikan/jobseeker/GNGGdqdN-aturan-baru-bsu-kemenaker-2026-cair-rp600-ribu-cek-syarat-penerimanya"
     }
    ],
    "tag": [
@@ -555,31 +555,32 @@
    "dampakHR": [
     "Pastikan setiap rencana PHK menempuh 10 langkah pencegahan PHK di UU 27/2026 dan dibahas lewat bipartit sebelum keputusan diambil.",
     "Pastikan kepesertaan BPJS Ketenagakerjaan (termasuk JKP) seluruh karyawan aktif agar hak pekerja yang ter-PHK terlindungi.",
-    "Dokumentasikan alasan dan proses bila ada efisiensi, karena pelanggaran kini lebih mudah diadukan lewat Desk Ketenagakerjaan Polri.",
-    "Anggarkan pesangon dengan skema baru (pengali 0,5 dihapus) dan pantau aturan dana cadangan pesangon."
+    "Dokumentasikan alasan dan proses bila ada efisiensi, karena pelanggaran kini lebih mudah diadukan.",
+    "Anggarkan pesangon dengan skema baru (pengali 0,5 dihapus) dan pantau aturan dana cadangan pesangon.",
+    "Pantau kondisi pesanan/utilisasi pabrik sebagai sinyal dini; siapkan rencana efisiensi non-PHK lebih dulu bila permintaan melemah pada 2027."
    ],
-   "diperbarui": "2026-12-09",
+   "diperbarui": "2026-12-10",
    "judul": "Kemnaker: PHK Januari-November 2026 tembus 80.801 pekerja, Jawa Timur urutan ke-4",
    "kategori": "PHK & Pesangon",
    "lingkup": "Nasional",
    "panas": 2,
-   "ringkasan": "Kemnaker merilis data PHK sepanjang Januari-November 2026 sebanyak 80.801 pekerja, berdasarkan laporan di sistem Jaminan Kehilangan Pekerjaan (JKP). Jawa Barat tertinggi 16.764 orang (sekitar 20,75% dari total nasional), disusul Banten 10.197, Jawa Tengah 7.760, Jawa Timur 7.054, dan DKI Jakarta 6.226. Kemnaker menegaskan angka tahun berjalan belum final dan masih bisa bertambah; pekerja yang mengundurkan diri, pensiun, cacat total tetap, atau meninggal tidak dihitung. Tren PHK yang masih tinggi sejalan dengan kewajiban baru di UU 27/2026 (10 langkah wajib mencegah PHK dan skema pesangon baru).",
+   "ringkasan": "Kemnaker merilis data PHK sepanjang Januari-November 2026 sebanyak 80.801 pekerja (berdasarkan laporan di sistem JKP): Jawa Barat tertinggi 16.764, lalu Banten 10.197, Jawa Tengah 7.760, Jawa Timur 7.054 (urutan ke-4), dan DKI 6.226. KSPI/Partai Buruh mencatat angka lebih tinggi, sekitar 89 ribu sampai 7 Desember 2026, karena beda metode pendataan (pendataan serikat baru ditutup 25 Desember) dan memperkirakan total 2026 bisa mendekati 100 ribu. Analisis CNN Indonesia (7-8 Desember) memproyeksikan gelombang PHK masih berlanjut pada 2027; sektor padat karya (tekstil, garmen, alas kaki) paling rentan akibat lemahnya daya beli dan tekanan impor, dengan peluang perbaikan baru pada semester II 2027. Kemnaker menegaskan angka tahun berjalan belum final; pekerja yang mengundurkan diri, pensiun, cacat total tetap, atau meninggal tidak dihitung. Tren ini sejalan dengan kewajiban baru di UU 27/2026 (10 langkah wajib mencegah PHK dan skema pesangon baru).",
    "sumber": [
     {
-     "judul": "CNN Indonesia - Kemnaker rilis korban PHK sentuh 80 ribu orang",
-     "url": "https://cnnindonesia.com/ekonomi/20261205143810-92-1435330/kemnaker-rilis-korban-phk-sentuh-80-ribu-orang"
+     "judul": "CNN Indonesia (7 Des) - Gelombang PHK diproyeksi berlanjut pada 2027",
+     "url": "https://cnnindonesia.com/ekonomi/20261207152336-92-1435901/gelombang-phk-diproyeksi-berlanjut-pada-2027"
     },
     {
-     "judul": "NU Online - PHK capai 80.801 pekerja hingga November 2026, Jawa Barat tertinggi",
-     "url": "https://nu.or.id/nasional/phk-capai-80-801-pekerja-hingga-november-2026-jawa-barat-tertinggi-Doerw"
+     "judul": "CNN Indonesia (8 Des) - Kenapa 89 ribu buruh bisa kena PHK",
+     "url": "https://cnnindonesia.com/ekonomi/20261208071423-532-1436104/kenapa-89-ribu-buruh-bisa-kena-phk"
+    },
+    {
+     "judul": "Detik Finance - 100 ribu buruh diprediksi kena PHK",
+     "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8787794/100-ribu-buruh-diprediksi-kena-phk"
     },
     {
      "judul": "Katadata - Gelombang PHK tembus 80 ribu orang, Jawa Barat terbanyak",
      "url": "https://katadata.co.id/berita/industri/6b16768dc27b7/gelombang-phk-tembus-80-ribu-orang-jawa-barat-terbanyak"
-    },
-    {
-     "judul": "Emitennews - Korban PHK bertambah jadi 80.801 orang, terbesar dari Jabar",
-     "url": "https://emitennews.com/news/korban-phk-bertambah-jadi-80801-orang-terbesar-dari-jabar"
     }
    ],
    "tag": [
@@ -860,6 +861,12 @@
    "id": "batas-30-hari-uu-pk"
   },
   {
+   "judul": "Perkiraan pencairan BSU 2026 (Rp600 ribu)",
+   "keterangan": "Menko Perekonomian Airlangga (8-9 Desember) menargetkan BSU 2026 Rp600 ribu mulai cair setelah 14 Desember 2026, diupayakan sebelum tutup buku APBN 2026, lewat bank Himbara (BRI/BNI/BSI/Mandiri) dan PT Pos Indonesia. Tanggal belum pasti per orang. HR: pantau pengumuman resmi dan arahkan karyawan cek status di bsu.kemnaker.go.id pakai NIK.",
+   "tanggal": "2026-12-14",
+   "id": "bsu-cair-2026"
+  },
+  {
    "judul": "Rencana demo besar buruh Jatim",
    "keterangan": "Aksi buruh Jatim dijadwalkan 25 November menolak UMP 2027 Rp2,73 juta dan mengawal UMK, sebagian di pemkab/pemkot dan kantor Gubernur, bertepatan dengan hari penetapan UMK 2027. Pelaksanaan dan skala terbaru belum terkonfirmasi dari pemberitaan. Koordinasikan izin dan operasional shift.",
    "tanggal": "2026-11-25",
@@ -924,13 +931,13 @@
    },
    {
     "level": "sedang",
-    "ref": "regulasi:kepgub-jatim-umsk-2027",
-    "teks": "UMSK Tuban 2027 ~Rp3,58 juta hanya untuk 5 sektor (semen/listrik/migas); cek KBLI pabrik sigaret - kemungkinan besar dasar upah tetap UMK Rp3.413.111, bukan UMSK."
+    "ref": "trending:bsu-2026-rp900-ribu",
+    "teks": "BSU 2026 Rp600 ribu ditargetkan cair setelah 14 Desember lewat Himbara/Pos; siapkan data upah karyawan <= Rp3,5 juta dan arahkan cek ke bsu.kemnaker.go.id."
    },
    {
     "level": "sedang",
-    "ref": "regulasi:permenaker-18-2026",
-    "teks": "BSU 2026 jadi Rp600 ribu dibayar sekaligus (Permenaker 18/2026); rapikan data upah BPJS karyawan <= Rp3,5 juta, ingat belum ada yang cair dan jadwal belum pasti, cek hanya bsu.kemnaker.go.id."
+    "ref": "regulasi:kepgub-jatim-umsk-2027",
+    "teks": "UMSK Tuban 2027 ~Rp3,58 juta hanya untuk 5 sektor (semen/listrik/migas); cek KBLI pabrik sigaret - kemungkinan besar dasar upah tetap UMK Rp3.413.111."
    },
    {
     "level": "sedang",
@@ -940,15 +947,10 @@
    {
     "level": "info",
     "ref": "trending:phk-80-ribu-2026",
-    "teks": "PHK nasional Jan-Nov 2026 tembus 80.801 pekerja (Jatim ke-4); pastikan prosedur PHK ikut UU baru dan kepesertaan JKP seluruh karyawan aktif."
-   },
-   {
-    "level": "info",
-    "ref": "trending:umsk-jatim-2027-ditetapkan",
-    "teks": "Serikat Jatim (FSPMI/GASPER) masih menyiapkan gugatan PTUN atas upah 2027 - belum terdaftar; pantau karena putusan bisa mengubah nilai upah di tengah tahun."
+    "teks": "PHK tinggi (Kemnaker 80.801 Jan-Nov; KSPI ~89 ribu) dan diproyeksi berlanjut 2027; pastikan prosedur PHK ikut UU baru dan JKP seluruh karyawan aktif."
    }
   ],
-  "ringkasan": "Tidak ada regulasi baru hari ini. Perkembangan: Kemnaker merilis data PHK Januari-November 2026 sebanyak 80.801 pekerja (Jawa Timur urutan ke-4, 7.054 orang; Jawa Barat tertinggi). Polemik BSU berlanjut - Permenaker 18/2026 memangkas BSU jadi Rp600 ribu, KSPI (Said Iqbal) pada 7 Desember menyurati Menaker/Airlangga/Presiden minta tetap Rp900 ribu, dan sampai awal Desember belum ada penerima yang melaporkan dana cair. UMK/UMSK Jatim 2027 tetap final; PP turunan UU 27/2026 dan gugatan PTUN serikat atas upah 2027 belum resmi terbit/terdaftar.",
-  "terakhirUpdate": "2026-12-09T09:10:00+07:00"
+  "ringkasan": "Tidak ada regulasi baru hari ini. Perkembangan: jadwal BSU 2026 Rp600 ribu makin jelas - Menko Airlangga (8-9 Des) menyebut dana ditargetkan cair setelah 14 Desember 2026 (sebelum tutup buku APBN) lewat bank Himbara dan Pos Indonesia, sekitar 12,27 juta pekerja lolos verifikasi; kabar sisa Rp300 ribu pada 2027 belum pasti. Data PHK juga disorot: KSPI mencatat ~89 ribu sampai 7 Des (Kemnaker 80.801 Jan-Nov) dan gelombang PHK diproyeksi berlanjut ke 2027, sektor padat karya paling rentan. PP turunan UU 27/2026 dan revisi Permenaker alih daya belum terbit; belum ada perkara uji materi UU 27/2026 yang terkonfirmasi di MK.",
+  "terakhirUpdate": "2026-12-10T09:20:00+07:00"
  }
 }
