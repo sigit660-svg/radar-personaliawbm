@@ -415,12 +415,12 @@
     "Ingatkan karyawan agar rekening bank tetap aktif dan sebagian BSU mungkin baru cair pada 2027.",
     "Arahkan pengecekan hanya ke bsu.kemnaker.go.id, bukan tautan dari pesan berantai."
    ],
-   "diperbarui": "2026-12-08",
+   "diperbarui": "2026-12-09",
    "judul": "BSU 2026 dipangkas jadi Rp600 ribu (dibayar sekaligus) lewat Permenaker 18/2026",
    "kategori": "Upah",
    "lingkup": "Nasional",
    "panas": 3,
-   "ringkasan": "Pada 4 Desember 2026 pemerintah menerbitkan Permenaker 18/2026 (perubahan ketiga atas Permenaker 10/2022) yang mengubah skema BSU 2026: nilainya turun dari Rp900 ribu menjadi Rp600 ribu dan dibayar sekaligus (sebelumnya rencana Rp300 ribu per bulan selama 3 bulan), untuk periode November-Desember 2026. Pemerintah menyebut pemangkasan karena pertimbangan ruang anggaran dan tata kelola penyaluran. Syarat penerima pada dasarnya tetap: peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026 dan upah maksimal Rp3,5 juta; ASN, TNI, Polri dikecualikan. KSPI (Said Iqbal) memprotes dan meminta nilai tetap Rp900 ribu. Penyaluran bertahap lewat bank Himbara dan Pos Indonesia tanpa perlu mendaftar; jadwal per bank belum pasti dan sebagian penerima mungkin baru menerima pada 2027. Per 7-8 Desember laman bsu.kemnaker.go.id dilaporkan belum menampilkan angka baru. Pengecekan hanya lewat bsu.kemnaker.go.id, waspadai tautan palsu.",
+   "ringkasan": "Pada 4 Desember 2026 pemerintah menerbitkan Permenaker 18/2026 (perubahan ketiga atas Permenaker 10/2022) yang mengubah skema BSU 2026: nilainya turun dari Rp900 ribu menjadi Rp600 ribu dan dibayar sekaligus (semula rencana Rp300 ribu per bulan selama 3 bulan), untuk periode November-Desember 2026. Wakil Menko Perekonomian menjelaskan dana diberikan untuk November dan Desember masing-masing Rp300 ribu. KSPI (Said Iqbal) memprotes: pada 7 Desember ia menyatakan akan menyurati Menaker, Menko Airlangga, dan Presiden Prabowo agar nilai dikembalikan ke Rp900 ribu, karena sebelumnya Airlangga menyebut angka Rp900 ribu. Media masih simpang siur (sebagian berita awal Desember tetap menyebut Rp900 ribu). Syarat penerima tetap: peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026 dan upah maksimal Rp3,5 juta; ASN, TNI, Polri dikecualikan. Penyaluran bertahap lewat bank Himbara dan Pos Indonesia tanpa perlu mendaftar; sampai awal Desember belum ada penerima yang melaporkan dana cair dan jadwal per bank belum pasti (sebagian bisa mundur ke 2027). Pengecekan hanya lewat bsu.kemnaker.go.id, waspadai tautan palsu.",
    "sumber": [
     {
      "judul": "Detik Jatim - BSU 2026 Rp600 ribu dibayar sekaligus, simak aturan terbarunya",
@@ -481,37 +481,6 @@
    ],
    "tanggal": "2026-11-16",
    "id": "depenas-kosong-upah-2027"
-  },
-  {
-   "dampakHR": [
-    "Pastikan pembayaran upah, pesangon, dan iuran BPJS tepat waktu karena pelanggaran kini lebih mudah diadukan ke polisi.",
-    "Rapikan dokumentasi kasus PHK dan perselisihan yang sedang berjalan.",
-    "Tunjuk PIC hukum/HR untuk menanggapi bila ada panggilan klarifikasi dari polres."
-   ],
-   "diperbarui": "2026-10-19",
-   "judul": "Polri buka 35 Desk Ketenagakerjaan di polres kawasan industri",
-   "kategori": "Hubungan Industrial",
-   "lingkup": "Nasional",
-   "panas": 2,
-   "ringkasan": "Kapolri meresmikan Desk Ketenagakerjaan di 14 polda dan 35 polres secara serentak, dengan acara di Polres Jombang yang dihadiri Gubernur dan Kapolda Jatim. Desk melayani konsultasi dan aduan pidana ketenagakerjaan seperti PHK, pesangon, upah, kepesertaan BPJS, dan K3. Polri mencatat 395 aduan sejak 2025, 313 masih ditangani. Apakah Polres Tuban atau Gresik termasuk belum terkonfirmasi.",
-   "sumber": [
-    {
-     "judul": "Hukumonline – Kapolri resmikan 35 Desk Ketenagakerjaan",
-     "url": "https://www.hukumonline.com/berita/a/perkuat-perlindungan-buruh--kapolri-resmikan-35-desk-ketenagakerjaan-di-tingkat-polres-lt6ad34bf129624/"
-    },
-    {
-     "judul": "Antara – Polri tangani 395 aduan ketenagakerjaan",
-     "url": "https://antaranews.com/berita/5793237/polri-tangani-395-aduan-ketenagakerjaan-sejak-2025"
-    }
-   ],
-   "tag": [
-    "Polri",
-    "pidana ketenagakerjaan",
-    "aduan",
-    "Jombang"
-   ],
-   "tanggal": "2026-10-17",
-   "id": "desk-ketenagakerjaan-polri"
   },
   {
    "dampakHR": [
@@ -581,6 +550,47 @@
    ],
    "tanggal": "2026-10-14",
    "id": "pesangon-uu-baru"
+  },
+  {
+   "dampakHR": [
+    "Pastikan setiap rencana PHK menempuh 10 langkah pencegahan PHK di UU 27/2026 dan dibahas lewat bipartit sebelum keputusan diambil.",
+    "Pastikan kepesertaan BPJS Ketenagakerjaan (termasuk JKP) seluruh karyawan aktif agar hak pekerja yang ter-PHK terlindungi.",
+    "Dokumentasikan alasan dan proses bila ada efisiensi, karena pelanggaran kini lebih mudah diadukan lewat Desk Ketenagakerjaan Polri.",
+    "Anggarkan pesangon dengan skema baru (pengali 0,5 dihapus) dan pantau aturan dana cadangan pesangon."
+   ],
+   "diperbarui": "2026-12-09",
+   "judul": "Kemnaker: PHK Januari-November 2026 tembus 80.801 pekerja, Jawa Timur urutan ke-4",
+   "kategori": "PHK & Pesangon",
+   "lingkup": "Nasional",
+   "panas": 2,
+   "ringkasan": "Kemnaker merilis data PHK sepanjang Januari-November 2026 sebanyak 80.801 pekerja, berdasarkan laporan di sistem Jaminan Kehilangan Pekerjaan (JKP). Jawa Barat tertinggi 16.764 orang (sekitar 20,75% dari total nasional), disusul Banten 10.197, Jawa Tengah 7.760, Jawa Timur 7.054, dan DKI Jakarta 6.226. Kemnaker menegaskan angka tahun berjalan belum final dan masih bisa bertambah; pekerja yang mengundurkan diri, pensiun, cacat total tetap, atau meninggal tidak dihitung. Tren PHK yang masih tinggi sejalan dengan kewajiban baru di UU 27/2026 (10 langkah wajib mencegah PHK dan skema pesangon baru).",
+   "sumber": [
+    {
+     "judul": "CNN Indonesia - Kemnaker rilis korban PHK sentuh 80 ribu orang",
+     "url": "https://cnnindonesia.com/ekonomi/20261205143810-92-1435330/kemnaker-rilis-korban-phk-sentuh-80-ribu-orang"
+    },
+    {
+     "judul": "NU Online - PHK capai 80.801 pekerja hingga November 2026, Jawa Barat tertinggi",
+     "url": "https://nu.or.id/nasional/phk-capai-80-801-pekerja-hingga-november-2026-jawa-barat-tertinggi-Doerw"
+    },
+    {
+     "judul": "Katadata - Gelombang PHK tembus 80 ribu orang, Jawa Barat terbanyak",
+     "url": "https://katadata.co.id/berita/industri/6b16768dc27b7/gelombang-phk-tembus-80-ribu-orang-jawa-barat-terbanyak"
+    },
+    {
+     "judul": "Emitennews - Korban PHK bertambah jadi 80.801 orang, terbesar dari Jabar",
+     "url": "https://emitennews.com/news/korban-phk-bertambah-jadi-80801-orang-terbesar-dari-jabar"
+    }
+   ],
+   "tag": [
+    "PHK",
+    "JKP",
+    "Jawa Timur",
+    "Jawa Barat",
+    "BPJS Ketenagakerjaan"
+   ],
+   "tanggal": "2026-12-05",
+   "id": "phk-80-ribu-2026"
   },
   {
    "dampakHR": [
@@ -920,7 +930,7 @@
    {
     "level": "sedang",
     "ref": "regulasi:permenaker-18-2026",
-    "teks": "BSU 2026 Rp600 ribu dibayar sekaligus (Permenaker 18/2026); rapikan data upah BPJS karyawan <= Rp3,5 juta, ingat jadwal cair belum pasti dan laman resmi belum update, waspada hoaks."
+    "teks": "BSU 2026 jadi Rp600 ribu dibayar sekaligus (Permenaker 18/2026); rapikan data upah BPJS karyawan <= Rp3,5 juta, ingat belum ada yang cair dan jadwal belum pasti, cek hanya bsu.kemnaker.go.id."
    },
    {
     "level": "sedang",
@@ -928,17 +938,17 @@
     "teks": "UU 27/2026 berlaku dengan masa transisi 1 tahun; cocokkan pasal PKWT, pesangon, dan PHK. PP turunan belum terbit, pantau JDIH Kemnaker."
    },
    {
-    "level": "sedang",
-    "ref": "trending:pesangon-uu-baru",
-    "teks": "Dana cadangan pesangon (Pasal 253) wajib dan dikelola lembaga pemerintah; anggarkan sekarang, pengalihan dana mulai paling lambat Oktober 2027, tata cara menunggu PP."
+    "level": "info",
+    "ref": "trending:phk-80-ribu-2026",
+    "teks": "PHK nasional Jan-Nov 2026 tembus 80.801 pekerja (Jatim ke-4); pastikan prosedur PHK ikut UU baru dan kepesertaan JKP seluruh karyawan aktif."
    },
    {
     "level": "info",
     "ref": "trending:umsk-jatim-2027-ditetapkan",
-    "teks": "Serikat Jatim (FSPMI) masih menyiapkan gugatan PTUN atas UMK/UMSK 2027 - belum terdaftar; pantau karena putusan bisa mengubah nilai upah di tengah tahun."
+    "teks": "Serikat Jatim (FSPMI/GASPER) masih menyiapkan gugatan PTUN atas upah 2027 - belum terdaftar; pantau karena putusan bisa mengubah nilai upah di tengah tahun."
    }
   ],
-  "ringkasan": "Tidak ada regulasi baru sejak kemarin. Perkembangan: aturan BSU 2026 Rp600 ribu (Permenaker 18/2026) dikonfirmasi lagi oleh media 7-8 Desember sebagai perubahan ketiga atas Permenaker 10/2022; KSPI memprotes dan meminta nilai tetap Rp900 ribu, dan laman resmi bsu.kemnaker.go.id dilaporkan belum menampilkan angka baru. UMK/UMSK Jatim 2027 tetap final; PP turunan UU 27/2026 dan gugatan PTUN serikat atas upah 2027 belum ada yang resmi terbit/terdaftar.",
-  "terakhirUpdate": "2026-12-08T09:00:00+07:00"
+  "ringkasan": "Tidak ada regulasi baru hari ini. Perkembangan: Kemnaker merilis data PHK Januari-November 2026 sebanyak 80.801 pekerja (Jawa Timur urutan ke-4, 7.054 orang; Jawa Barat tertinggi). Polemik BSU berlanjut - Permenaker 18/2026 memangkas BSU jadi Rp600 ribu, KSPI (Said Iqbal) pada 7 Desember menyurati Menaker/Airlangga/Presiden minta tetap Rp900 ribu, dan sampai awal Desember belum ada penerima yang melaporkan dana cair. UMK/UMSK Jatim 2027 tetap final; PP turunan UU 27/2026 dan gugatan PTUN serikat atas upah 2027 belum resmi terbit/terdaftar.",
+  "terakhirUpdate": "2026-12-09T09:10:00+07:00"
  }
 }
