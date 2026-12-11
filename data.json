@@ -927,12 +927,12 @@
    {
     "level": "tinggi",
     "ref": "regulasi:kepgub-jatim-umk-2027",
-    "teks": "UMK Tuban 2027 final Rp3.413.111 (naik ~5%); kunci angka ini di master payroll Januari dan hitung ulang lembur, BPJS, serta dasar THR 2027."
+    "teks": "UMK Tuban 2027 Rp3.413.111 berlaku 1 Januari (±3 minggu lagi); kunci angka ini di payroll Januari dan hitung ulang lembur, BPJS, serta dasar THR 2027."
    },
    {
-    "level": "sedang",
+    "level": "tinggi",
     "ref": "trending:bsu-2026-rp900-ribu",
-    "teks": "BSU 2026 Rp600 ribu ditargetkan cair setelah 14 Desember lewat Himbara/Pos; siapkan data upah karyawan <= Rp3,5 juta dan arahkan cek ke bsu.kemnaker.go.id."
+    "teks": "BSU 2026 Rp600 ribu ditargetkan mulai cair setelah 14 Desember (±3 hari lagi); siapkan data karyawan bergaji <=Rp3,5 juta dan arahkan cek ke bsu.kemnaker.go.id pakai NIK."
    },
    {
     "level": "sedang",
@@ -947,10 +947,10 @@
    {
     "level": "info",
     "ref": "trending:phk-80-ribu-2026",
-    "teks": "PHK tinggi (Kemnaker 80.801 Jan-Nov; KSPI ~89 ribu) dan diproyeksi berlanjut 2027; pastikan prosedur PHK ikut UU baru dan JKP seluruh karyawan aktif."
+    "teks": "PHK tinggi (Kemnaker 80.801 Jan-Nov) dan diproyeksi berlanjut 2027; pastikan prosedur PHK ikut UU baru dan JKP seluruh karyawan aktif."
    }
   ],
-  "ringkasan": "Tidak ada regulasi baru hari ini. Perkembangan: jadwal BSU 2026 Rp600 ribu makin jelas - Menko Airlangga (8-9 Des) menyebut dana ditargetkan cair setelah 14 Desember 2026 (sebelum tutup buku APBN) lewat bank Himbara dan Pos Indonesia, sekitar 12,27 juta pekerja lolos verifikasi; kabar sisa Rp300 ribu pada 2027 belum pasti. Data PHK juga disorot: KSPI mencatat ~89 ribu sampai 7 Des (Kemnaker 80.801 Jan-Nov) dan gelombang PHK diproyeksi berlanjut ke 2027, sektor padat karya paling rentan. PP turunan UU 27/2026 dan revisi Permenaker alih daya belum terbit; belum ada perkara uji materi UU 27/2026 yang terkonfirmasi di MK.",
-  "terakhirUpdate": "2026-12-10T09:20:00+07:00"
+  "ringkasan": "Tidak ada regulasi baru hari ini. Dua tenggat makin dekat: (1) BSU 2026 Rp600 ribu (dibayar sekaligus) ditargetkan mulai cair setelah 14 Desember 2026 - tinggal sekitar 3 hari lagi; pemerintah menyebut ~12,27 juta pekerja lolos verifikasi dan penyaluran lewat bank Himbara serta Pos Indonesia. (2) UMK Tuban 2027 Rp3.413.111 mulai berlaku 1 Januari 2027 - sekitar 3 minggu lagi. Data PHK masih di angka Kemnaker 80.801 (Jan-Nov) dan diproyeksi berlanjut ke 2027. PP turunan UU 27/2026 dan revisi Permenaker alih daya belum terbit; belum ada perkara uji materi UU 27/2026 yang terkonfirmasi di MK.",
+  "terakhirUpdate": "2026-12-11T09:15:00+07:00"
  }
 }
