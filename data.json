@@ -410,33 +410,34 @@
  "tr": [
   {
    "dampakHR": [
-    "Perbarui pesan ke karyawan: BSU 2026 Rp600 ribu ditargetkan cair setelah 14 Desember 2026 lewat bank Himbara (BRI/BNI/BSI/Mandiri) atau Pos Indonesia; tanggal pasti per orang belum tentu sama.",
-    "Verifikasi data upah dan status kepesertaan BPJS Ketenagakerjaan karyawan bergaji <= Rp3,5 juta agar yang berhak tidak terlewat.",
-    "Ingatkan karyawan agar rekening bank tetap aktif; sebagian/sisa dana mungkin baru cair pada 2027 (skema carry-over, belum pasti).",
-    "Arahkan pengecekan hanya ke bsu.kemnaker.go.id pakai NIK, jangan lewat tautan dari pesan berantai, dan jangan memotong/menahan BSU karyawan."
+    "Umumkan ke karyawan: BSU 2026 Rp600 ribu sudah mulai cair bertahap; cek status sendiri di bsu.kemnaker.go.id pakai NIK, jangan lewat tautan dari pesan berantai.",
+    "Ingatkan karyawan bergaji <= Rp3,5 juta agar rekening bank Himbara (BRI/BNI/BSI/Mandiri) tetap aktif; yang tidak punya rekening Himbara bisa dilayani lewat Pos Indonesia/Pospay.",
+    "Cocokkan daftar karyawan bergaji <= Rp3,5 juta dengan status kepesertaan BPJS Ketenagakerjaan (acuan sampai Agustus 2026) agar yang berhak tidak terlewat.",
+    "Jangan memotong atau menahan BSU karyawan; dana ditransfer langsung ke rekening atau kanal penerima.",
+    "Pantau kabar sisa Rp300 ribu yang disebut menyusul Januari 2027 dan sampaikan ke karyawan sebagai info yang belum pasti sampai ada pengumuman resmi."
    ],
-   "diperbarui": "2026-12-10",
-   "judul": "BSU 2026 dipangkas jadi Rp600 ribu (dibayar sekaligus) lewat Permenaker 18/2026",
+   "diperbarui": "2026-12-12",
+   "judul": "BSU 2026 Rp600 ribu mulai cair bertahap; cek penerima sudah bisa pakai NIK",
    "kategori": "Upah",
    "lingkup": "Nasional",
    "panas": 3,
-   "ringkasan": "BSU 2026 diatur Permenaker 18/2026 (4 Desember): nilainya turun dari Rp900 ribu menjadi Rp600 ribu dan dibayar sekaligus untuk periode November-Desember 2026 (masing-masing Rp300 ribu). Kabar terbaru soal jadwal: pada 8-9 Desember Menko Perekonomian Airlangga menyatakan BSU ditargetkan cair SETELAH 14 Desember 2026 (sekitar pekan ketiga Desember) dan diupayakan sebelum tutup buku APBN 2026; penyaluran lewat bank Himbara (BRI, BNI, BSI, Mandiri) dan PT Pos Indonesia tanpa perlu mendaftar. Pemerintah menyebut sekitar 12,27 juta pekerja lolos verifikasi. Tanggal 14 Desember bukan jaminan dana langsung masuk hari itu karena bergantung kesiapan data. Ada kabar sebagian/sisa Rp300 ribu menyusul lewat skema carry-over pada Januari 2027, tetapi sumber masih simpang siur dan belum terkonfirmasi. KSPI (Said Iqbal) sebelumnya memprotes pemangkasan dan meminta nilai dikembalikan ke Rp900 ribu. Syarat penerima tetap: peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026 dan upah maksimal Rp3,5 juta; ASN, TNI, Polri dikecualikan. Pengecekan hanya lewat bsu.kemnaker.go.id pakai NIK, waspadai tautan palsu.",
+   "ringkasan": "Kabar terbaru (10-12 Desember): BSU 2026 Rp600 ribu sudah mulai masuk ke rekening sebagian pekerja secara bertahap, dilaporkan lewat BRI dan BSI sejak sekitar 10 Desember 2026, dan fitur cek penerima pakai NIK di bsu.kemnaker.go.id sudah bisa diakses. Pemerintah (Menko Perekonomian Airlangga) tetap menyebut penyaluran penuh ditargetkan dimulai setelah 14 Desember 2026 dan diupayakan sebelum tutup buku APBN 2026; pencairan tidak serentak, jadi tanggal masuk dana tiap orang bisa berbeda. Nilai Rp600 ribu dibayar sekaligus untuk periode November-Desember 2026 (dasar Permenaker 18/2026). Sejumlah media menyebut sisa Rp300 ribu akan menyusul pada Januari 2027, tetapi kepastian skema ini masih perlu dicek ke sumber resmi. Syarat penerima tetap: peserta aktif BPJS Ketenagakerjaan kategori Penerima Upah sampai Agustus 2026 dan upah terakhir yang dilaporkan maksimal Rp3,5 juta; ASN, TNI, dan Polri dikecualikan. Pemerintah menyebut sekitar 12,27 juta pekerja lolos verifikasi. Cek hanya lewat bsu.kemnaker.go.id pakai NIK, waspadai tautan/pesan palsu.",
    "sumber": [
     {
-     "judul": "Radar Pati (9 Des) - Airlangga: BSU Rp600 ribu cair setelah 14 Desember, cara cek penerima",
-     "url": "https://radarpati.jawapos.com/ekonomi/2612090058/menko-perekonomian-airlangga-bsu-rp-600-ribu-cair-setelah-14-desember-ini-cara-cek-penerima"
+     "judul": "Kompas (10 Des) - BSU 2026 Rp600.000 mulai cair, cara cek pakai NIK",
+     "url": "https://money.kompas.com/read/2026/12/10/211804426/bsu-2026-rp-600000-mulai-cair-simak-cara-cek-penerima-pakai-nik"
     },
     {
-     "judul": "Radar Solo (10 Des) - BSU 2026 cair mulai 14 Desember, cek rekening Himbara di bsu.kemnaker.go.id",
-     "url": "https://radarsolo.jawapos.com/nasional/2612100015/bsu-2026-cair-mulai-14-desember-cek-rekening-bri-bni-bsi-mandiri-buka-bsukemnakergoid-pakai-nik-ktp"
+     "judul": "Detik (11 Des) - BSU 2026 mulai cair ke rekening, cara cek penerima",
+     "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8793635/bsu-2026-mulai-cair-ke-rekening-simak-cara-cek-penerimanya"
     },
     {
-     "judul": "RMOL (9 Des) - BSU Rp600 ribu ditargetkan cair sebelum tutup buku APBN 2026",
-     "url": "https://rmol.id/read/2026/12/09/731159/bsu-rp600-ribu-ditargetkan-cair-sebelum-tutup-buku-apbn-2026"
+     "judul": "Kompas (12 Des) - Cara cek BSU 2026, link resmi lihat penerima Rp600.000",
+     "url": "https://money.kompas.com/read/2026/12/12/063958826/cara-cek-bsu-2026-ini-link-resmi-lihat-penerima-rp-600000"
     },
     {
-     "judul": "Detik Jatim - BSU 2026 Rp600 ribu dibayar sekaligus, simak aturan terbarunya",
-     "url": "https://www.detik.com/jatim/berita/d-8788191/bsu-2026-rp600-ribu-dibayar-sekaligus-simak-aturan-terbarunya"
+     "judul": "Metro TV - Airlangga pastikan BSU tersalurkan setelah 14 Desember 2026",
+     "url": "https://www.metrotvnews.com/read/KXyCmY7O-airlangga-pastikan-bsu-tersalurkan-setelah-14-desember-2026"
     }
    ],
    "tag": [
@@ -444,7 +445,7 @@
     "subsidi upah",
     "BPJS Ketenagakerjaan"
    ],
-   "tanggal": "2026-12-04",
+   "tanggal": "2026-12-10",
    "id": "bsu-2026-rp900-ribu"
   },
   {
@@ -861,8 +862,8 @@
    "id": "batas-30-hari-uu-pk"
   },
   {
-   "judul": "Perkiraan pencairan BSU 2026 (Rp600 ribu)",
-   "keterangan": "Menko Perekonomian Airlangga (8-9 Desember) menargetkan BSU 2026 Rp600 ribu mulai cair setelah 14 Desember 2026, diupayakan sebelum tutup buku APBN 2026, lewat bank Himbara (BRI/BNI/BSI/Mandiri) dan PT Pos Indonesia. Tanggal belum pasti per orang. HR: pantau pengumuman resmi dan arahkan karyawan cek status di bsu.kemnaker.go.id pakai NIK.",
+   "judul": "Pencairan BSU 2026 (Rp600 ribu) mulai berjalan",
+   "keterangan": "BSU 2026 Rp600 ribu (dibayar sekaligus) sudah mulai masuk ke rekening sebagian pekerja secara bertahap, dilaporkan lewat BRI/BSI sejak sekitar 10 Desember 2026, dan fitur cek penerima pakai NIK di bsu.kemnaker.go.id sudah aktif. Pemerintah (Menko Airlangga) menyebut penyaluran penuh ditargetkan dimulai setelah 14 Desember 2026, lewat bank Himbara (BRI/BNI/BSI/Mandiri) dan PT Pos Indonesia; pencairan tidak serentak. HR: arahkan karyawan cek status sendiri di bsu.kemnaker.go.id pakai NIK dan pastikan rekening aktif.",
    "tanggal": "2026-12-14",
    "id": "bsu-cair-2026"
   },
@@ -926,13 +927,13 @@
   "rekap": [
    {
     "level": "tinggi",
-    "ref": "regulasi:kepgub-jatim-umk-2027",
-    "teks": "UMK Tuban 2027 Rp3.413.111 berlaku 1 Januari (±3 minggu lagi); kunci angka ini di payroll Januari dan hitung ulang lembur, BPJS, serta dasar THR 2027."
+    "ref": "trending:bsu-2026-rp900-ribu",
+    "teks": "BSU 2026 Rp600 ribu sudah mulai cair bertahap; arahkan karyawan bergaji <=Rp3,5 juta cek status di bsu.kemnaker.go.id pakai NIK dan pastikan rekening aktif."
    },
    {
     "level": "tinggi",
-    "ref": "trending:bsu-2026-rp900-ribu",
-    "teks": "BSU 2026 Rp600 ribu ditargetkan mulai cair setelah 14 Desember (±3 hari lagi); siapkan data karyawan bergaji <=Rp3,5 juta dan arahkan cek ke bsu.kemnaker.go.id pakai NIK."
+    "ref": "regulasi:kepgub-jatim-umk-2027",
+    "teks": "UMK Tuban 2027 Rp3.413.111 berlaku 1 Januari (~3 minggu lagi); kunci angka ini di payroll Januari dan hitung ulang lembur, BPJS, serta dasar THR 2027."
    },
    {
     "level": "sedang",
@@ -942,7 +943,7 @@
    {
     "level": "sedang",
     "ref": "regulasi:uu-pelindungan-ketenagakerjaan-2026",
-    "teks": "UU 27/2026 berlaku dengan masa transisi 1 tahun; cocokkan pasal PKWT, pesangon, dan PHK. PP turunan belum terbit, pantau JDIH Kemnaker."
+    "teks": "UU 27/2026 berlaku dengan masa transisi 1 tahun; PP turunan (termasuk dana cadangan pesangon) masih digodok, pantau JDIH Kemnaker sebelum ubah kebijakan PKWT/pesangon/PHK."
    },
    {
     "level": "info",
@@ -950,7 +951,7 @@
     "teks": "PHK tinggi (Kemnaker 80.801 Jan-Nov) dan diproyeksi berlanjut 2027; pastikan prosedur PHK ikut UU baru dan JKP seluruh karyawan aktif."
    }
   ],
-  "ringkasan": "Tidak ada regulasi baru hari ini. Dua tenggat makin dekat: (1) BSU 2026 Rp600 ribu (dibayar sekaligus) ditargetkan mulai cair setelah 14 Desember 2026 - tinggal sekitar 3 hari lagi; pemerintah menyebut ~12,27 juta pekerja lolos verifikasi dan penyaluran lewat bank Himbara serta Pos Indonesia. (2) UMK Tuban 2027 Rp3.413.111 mulai berlaku 1 Januari 2027 - sekitar 3 minggu lagi. Data PHK masih di angka Kemnaker 80.801 (Jan-Nov) dan diproyeksi berlanjut ke 2027. PP turunan UU 27/2026 dan revisi Permenaker alih daya belum terbit; belum ada perkara uji materi UU 27/2026 yang terkonfirmasi di MK.",
-  "terakhirUpdate": "2026-12-11T09:15:00+07:00"
+  "ringkasan": "Perkembangan utama hari ini: BSU 2026 Rp600 ribu sudah mulai cair bertahap ke rekening sebagian pekerja (dilaporkan lewat BRI/BSI sejak sekitar 10 Desember) dan fitur cek penerima pakai NIK di bsu.kemnaker.go.id sudah aktif; pemerintah tetap mentarget penyaluran penuh dimulai setelah 14 Desember. Tidak ada regulasi baru: PP turunan UU 27/2026 (termasuk dana cadangan pesangon) masih digodok Kemnaker, revisi Permenaker alih daya belum terbit, dan belum ada perkara uji materi UU 27/2026 yang terkonfirmasi di MK. UMK Tuban 2027 Rp3.413.111 tetap mulai berlaku 1 Januari 2027 (sekitar 3 minggu lagi).",
+  "terakhirUpdate": "2026-12-12T09:20:00+07:00"
  }
 }
