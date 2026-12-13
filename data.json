@@ -520,27 +520,32 @@
   },
   {
    "dampakHR": [
-    "Simulasikan kenaikan liabilitas pesangon untuk laporan keuangan/aktuaria.",
+    "Simulasikan kenaikan liabilitas pesangon untuk laporan keuangan/aktuaria karena pengali 0,5 dihapus.",
     "Siapkan ruang anggaran untuk iuran dana cadangan pesangon mulai paling lambat Oktober 2027; besarannya menunggu PP, pakai beberapa skenario.",
-    "Pantau PP dana cadangan pesangon dan penunjukan lembaga pengelola di JDIH Kemnaker."
+    "Catat bahwa pengecualian hanya untuk usaha mikro/kecil; pabrik termasuk wajib, jadi jangan menunda persiapan anggaran.",
+    "Pantau PP dana cadangan pesangon dan penunjukan lembaga pengelola di JDIH Kemnaker; abaikan kabar Danantara sampai ada aturan resmi."
    ],
-   "diperbarui": "2026-11-23",
+   "diperbarui": "2026-12-14",
    "judul": "Pesangon di UU 27/2026: pengali 0,5 dihapus, wajib dana cadangan (iuran perusahaan)",
    "kategori": "PHK & Pesangon",
    "lingkup": "Nasional",
    "panas": 3,
-   "ringkasan": "Pesangon minimal kini satu kali ketentuan, termasuk untuk PHK efisiensi, dan pengali 0,5 dihapus. Perusahaan wajib menyiapkan dana cadangan pesangon (diatur Pasal 253 UU 27/2026) lewat iuran tambahan. Lembaga pengelola ditargetkan terbentuk setelah masa transisi (paling lama 1 tahun) dan perusahaan diberi tenggat hingga Oktober 2027 untuk mulai mengalihkan dana; pengelolanya belum ditetapkan (kabar soal Danantara belum terkonfirmasi). Besaran iuran dan tata caranya menunggu PP.",
+   "ringkasan": "Pesangon minimal kini satu kali ketentuan, termasuk untuk PHK efisiensi, dan pengali 0,5 dihapus. Perusahaan wajib menyiapkan dana cadangan pesangon (diatur Pasal 253 UU 27/2026) lewat iuran tambahan; usaha mikro dan kecil dikecualikan (Pasal 253 ayat 4), jadi perusahaan menengah/besar seperti pabrik tetap wajib. Menaker Yassierli (9 Desember 2026) menegaskan aturan turunan masih dalam tahap pembahasan dan penyusunan: Kemnaker masih mengumpulkan aspirasi pemangku kepentingan dan mengkaji lembaga pengelola, serta membantah kabar dana wajib disetor ke Danantara. Perusahaan diberi tenggat sampai sekitar Oktober 2027 (setelah masa transisi 1 tahun) untuk mulai mengalihkan dana; besaran iuran dan tata caranya menunggu PP.",
    "sumber": [
     {
-     "judul": "Gebrak – Perusahaan wajib siapkan dana cadangan pesangon, pengelola belum ditentukan",
+     "judul": "Bisnis (9 Des) - Menaker ungkap kelanjutan dana cadangan pesangon",
+     "url": "https://ekonomi.bisnis.com/read/20261209/12/2028157/menaker-ungkap-kelanjutan-dana-cadangan-pesangon"
+    },
+    {
+     "judul": "Bisnis (17 Nov) - Pemerintah godok aturan turunan dana cadangan pesangon",
+     "url": "https://ekonomi.bisnis.com/read/20261117/12/2022071/pemerintah-godok-aturan-turunan-dana-cadangan-pesangon"
+    },
+    {
+     "judul": "Gebrak - Perusahaan wajib siapkan dana cadangan pesangon, pengelola belum ditentukan",
      "url": "https://www.gebrak.id/?p=62930"
     },
     {
-     "judul": "Afu.id – Tujuh poin penting UU",
-     "url": "https://afu.id/nasional/tujuh-poin-penting-uu-pelindungan-ketenagakerjaan-pkwt-pesangon-cuti-hingga-larangan-tahan-ijazah"
-    },
-    {
-     "judul": "Surabaya Inside – Pesangon PHK berubah di UU 27/2026",
+     "judul": "Surabaya Inside - Pesangon PHK berubah di UU 27/2026",
      "url": "https://www.surabayainside.com/41791/pesangon-phk-berubah-di-uu-nomor-27-tahun-2026-pengali-05-dihapus-ini-aturan-barunya"
     }
    ],
@@ -928,12 +933,17 @@
    {
     "level": "tinggi",
     "ref": "trending:bsu-2026-rp900-ribu",
-    "teks": "BSU 2026 Rp600 ribu sudah mulai cair bertahap; arahkan karyawan bergaji <=Rp3,5 juta cek status di bsu.kemnaker.go.id pakai NIK dan pastikan rekening aktif."
+    "teks": "BSU 2026 Rp600 ribu cair bertahap; penyaluran penuh ditarget mulai setelah 14 Des (besok) - arahkan karyawan bergaji <=Rp3,5 juta cek di bsu.kemnaker.go.id pakai NIK dan pastikan rekening aktif."
    },
    {
     "level": "tinggi",
     "ref": "regulasi:kepgub-jatim-umk-2027",
-    "teks": "UMK Tuban 2027 Rp3.413.111 berlaku 1 Januari (~3 minggu lagi); kunci angka ini di payroll Januari dan hitung ulang lembur, BPJS, serta dasar THR 2027."
+    "teks": "UMK Tuban 2027 Rp3.413.111 berlaku 1 Januari (~2,5 minggu lagi); kunci angka ini di payroll Januari dan hitung ulang lembur, BPJS, serta dasar THR 2027."
+   },
+   {
+    "level": "sedang",
+    "ref": "trending:pesangon-uu-baru",
+    "teks": "PP dana cadangan pesangon UU 27/2026 masih disusun Kemnaker (pengelola belum pasti, Danantara dibantah); mulai anggarkan iuran, penerapan diperkirakan Oktober 2027."
    },
    {
     "level": "sedang",
@@ -941,17 +951,12 @@
     "teks": "UMSK Tuban 2027 ~Rp3,58 juta hanya untuk 5 sektor (semen/listrik/migas); cek KBLI pabrik sigaret - kemungkinan besar dasar upah tetap UMK Rp3.413.111."
    },
    {
-    "level": "sedang",
-    "ref": "regulasi:uu-pelindungan-ketenagakerjaan-2026",
-    "teks": "UU 27/2026 berlaku dengan masa transisi 1 tahun; PP turunan (termasuk dana cadangan pesangon) masih digodok, pantau JDIH Kemnaker sebelum ubah kebijakan PKWT/pesangon/PHK."
-   },
-   {
     "level": "info",
     "ref": "trending:phk-80-ribu-2026",
-    "teks": "PHK tinggi (Kemnaker 80.801 Jan-Nov) dan diproyeksi berlanjut 2027; pastikan prosedur PHK ikut UU baru dan JKP seluruh karyawan aktif."
+    "teks": "PHK tinggi (Kemnaker 80.801 Jan-Nov) dan diproyeksi berlanjut 2027; pastikan prosedur PHK ikut UU 27/2026 dan JKP seluruh karyawan aktif."
    }
   ],
-  "ringkasan": "Perkembangan utama hari ini: BSU 2026 Rp600 ribu sudah mulai cair bertahap ke rekening sebagian pekerja (dilaporkan lewat BRI/BSI sejak sekitar 10 Desember) dan fitur cek penerima pakai NIK di bsu.kemnaker.go.id sudah aktif; pemerintah tetap mentarget penyaluran penuh dimulai setelah 14 Desember. Tidak ada regulasi baru: PP turunan UU 27/2026 (termasuk dana cadangan pesangon) masih digodok Kemnaker, revisi Permenaker alih daya belum terbit, dan belum ada perkara uji materi UU 27/2026 yang terkonfirmasi di MK. UMK Tuban 2027 Rp3.413.111 tetap mulai berlaku 1 Januari 2027 (sekitar 3 minggu lagi).",
-  "terakhirUpdate": "2026-12-12T09:20:00+07:00"
+  "ringkasan": "Tidak ada regulasi atau penetapan upah baru per 14 Desember 2026. BSU 2026 Rp600 ribu terus cair bertahap dan penyaluran penuh ditargetkan mulai setelah 14 Desember (besok). Menaker (9 Des) menegaskan PP dana cadangan pesangon UU 27/2026 masih disusun dan kabar pengelolaan oleh Danantara dibantah; usaha mikro/kecil dikecualikan. UMK Tuban 2027 Rp3.413.111 tetap berlaku 1 Januari 2027 (sekitar 2,5 minggu lagi).",
+  "terakhirUpdate": "2026-12-14T06:50:00+07:00"
  }
 }
